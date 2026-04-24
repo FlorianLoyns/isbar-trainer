@@ -150,31 +150,6 @@
       font-weight:800; font-size:12px; letter-spacing:1px; margin-right:8px;
     }
 
-    /* QR */
-    .qr-fab{
-      position:fixed; top:20px; right:20px; background:#111; color:#fff;
-      border-radius:999px; padding:10px 12px;
-      font-weight:700; font-size:14px; letter-spacing:.3px;
-      border:1px solid rgba(0,0,0,.2); box-shadow:0 6px 20px rgba(0,0,0,.15);
-      cursor:pointer; display:flex; align-items:center; gap:8px; z-index:1000;
-    }
-    .qr-fab .dot{ width:6px; height:6px; background:var(--accent); border-radius:50%; }
-    .qr-modal-backdrop{
-      position:fixed; inset:0; background:rgba(0,0,0,.5);
-      display:none; align-items:center; justify-content:center; z-index:1001;
-    }
-    .qr-modal{
-      background:#fff; border-radius:16px; padding:20px;
-      width:min(92vw,420px); border:1px solid #e5e7eb; box-shadow:0 20px 60px rgba(0,0,0,.2);
-    }
-    .qr-modal header{ display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
-    .qr-modal h3{ margin:0; font-size:18px; }
-    .qr-close{ background:transparent; border:none; font-size:20px; cursor:pointer; color:#000; }
-    .qr-canvas-wrap{
-      display:flex; justify-content:center; align-items:center; padding:10px;
-      background:#fff; border:1px solid #eee; border-radius:12px; margin:8px 0 6px;
-    }
-
     /* Footer (Impressum) – same style as other tools */
     footer {
       max-width: 960px; margin: 20px auto 0; padding: 12px 18px;
@@ -187,21 +162,10 @@
       body{ padding:12px; }
       button{ width:100%; }
       .controls{ gap:8px; }
-      .qr-fab{ display:none; }
     }
   </style>
 </head>
 <body>
-
-<button class="qr-fab" id="qrFab" aria-haspopup="dialog" title="QR-Code öffnen">
-  <span class="dot"></span> QR öffnen
-</button>
-<div class="qr-modal-backdrop" id="qrBackdrop" role="dialog" aria-modal="true">
-  <div class="qr-modal">
-    <header><h3>Seite schnell öffnen</h3><button class="qr-close" id="qrClose" aria-label="Schließen">×</button></header>
-    <div class="qr-canvas-wrap"><div id="qrCanvas"></div></div>
-  </div>
-</div>
 
 <h1>Übergabe-Trainer</h1>
 <p class="muted small">
@@ -272,7 +236,6 @@
   <a href="https://florianloyns.github.io/Impressum/" target="_blank" rel="noopener noreferrer">Impressum</a>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
 /* ===== Step definitions ===== */
 const STEP_DEFS = {
@@ -850,28 +813,6 @@ function showResult() {
 
   document.getElementById("btnNeu").addEventListener("click", () => location.reload());
 }
-
-/* ===== QR ===== */
-const qrFab = document.getElementById('qrFab');
-const qrBackdrop = document.getElementById('qrBackdrop');
-const qrClose = document.getElementById('qrClose');
-const qrCanvas = document.getElementById('qrCanvas');
-let qrMade = false;
-function openQR(){
-  qrBackdrop.style.display = 'flex';
-  if (!qrMade && typeof QRCode !== 'undefined'){
-    new QRCode(qrCanvas, { text: window.location.href, width: 220, height: 220, correctLevel: QRCode.CorrectLevel.H });
-    qrMade = true;
-  }
-}
-function closeQR(){ qrBackdrop.style.display = 'none'; }
-qrFab.addEventListener('click', openQR);
-qrClose.addEventListener('click', closeQR);
-qrBackdrop.addEventListener('click', e => { if (e.target === qrBackdrop) closeQR(); });
-window.addEventListener('keydown', e => { if (e.key === 'Escape') closeQR(); });
-window.addEventListener('load', () => {
-  if (typeof QRCode === 'undefined') qrFab.style.display = 'none';
-});
 </script>
 
 </body>
