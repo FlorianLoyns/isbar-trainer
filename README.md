@@ -2,6 +2,11 @@
 
 **Strukturierte Patientenübergabe üben — wähle zwischen SBAR, ISBAR und ISOBAR**
 
+[![Lizenz: CC BY-NC-SA 4.0](https://img.shields.io/badge/Lizenz-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-blue)](https://florianloyns.github.io/isbar-trainer/index.html)
+![Keine Abhängigkeiten](https://img.shields.io/badge/Abh%C3%A4ngigkeiten-keine-brightgreen)
+![Schema](https://img.shields.io/badge/Schema-SBAR%20%C2%B7%20ISBAR%20%C2%B7%20ISOBAR-teal)
+
 Dieses Repository enthält einen interaktiven Trainer für die strukturierte Patientenübergabe in der Pflege. Du kannst am Anfang selbst wählen, welches Schema du üben möchtest:
 
 - **SBAR** (4 Schritte, klassisches Kurz-Schema)
