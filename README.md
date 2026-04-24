@@ -1,2 +1,67 @@
-# isbar-trainer
-Übergabe-Trainer für die Pflegeausbildung – wähle zwischen SBAR, ISBAR und ISOBAR, übe drei Szenarien mit Sofort-Feedback und Musterübergabe am Ende.
+# Übergabe-Trainer
+
+**Strukturierte Patientenübergabe üben — wähle zwischen SBAR, ISBAR und ISOBAR**
+
+Dieses Repository enthält einen interaktiven Trainer für die strukturierte Patientenübergabe in der Pflege. Du kannst am Anfang selbst wählen, welches Schema du üben möchtest:
+
+- **SBAR** (4 Schritte, klassisches Kurz-Schema)
+- **ISBAR** (5 Schritte, in Deutschland weit verbreitet)
+- **ISOBAR** (6 Schritte, mit getrennten Observations und Read-back für Patientensicherheit)
+
+Der Trainer richtet sich an Auszubildende in der dreijährigen generalistischen Pflegeausbildung, die typische Übergabesituationen üben möchten: Telefonat mit der diensthabenden Ärztin, Schichtwechsel und Notfall in der Nacht.
+
+**[Hier klicken, um den Übergabe-Trainer direkt online auszuprobieren!](https://FlorianLoyns.github.io/isbar-trainer/)**
+
+## Beschreibung
+
+Am Start wählst du dein Schema. Der Trainer baut dann die passende Anzahl von Schritten pro Szenario auf:
+
+- SBAR → 12 Schritte insgesamt (3 Szenarien × 4 Schritte)
+- ISBAR → 15 Schritte insgesamt (3 Szenarien × 5 Schritte)
+- ISOBAR → 18 Schritte insgesamt (3 Szenarien × 6 Schritte)
+
+Die **drei Szenarien** sind:
+
+- **Postoperative Verschlechterung** — Telefonat mit der diensthabenden Ärztin
+- **Schichtwechsel** — Übergabe an die Spätschicht
+- **Akute Unruhe bei Demenz** — Nachtanruf beim diensthabenden Arzt
+
+Pro Schritt wählst du aus vier Formulierungen die passendste — danach siehst du sofortiges Feedback mit Begründung. Bei falschen Antworten wird die ideale Formulierung gezeigt. Nach allen Schritten eines Szenarios erscheint die **vollständige Musterübergabe** im gewählten Schema, so wie sie im echten Gespräch klingen würde.
+
+## Didaktischer Hintergrund
+
+Die drei Schemata sind strukturierte Tools zur mündlichen Übergabe in der Pflege und Medizin. Sie entstanden ursprünglich in der Luftfahrt und dem Militär, wurden ab den 2000er Jahren ins Gesundheitswesen übertragen.
+
+- **S** / **I** — Situation bzw. Identification: wer spricht mit wem, um welchen Patienten (I), was ist gerade das Problem (S)
+- **O** — Observations (nur ISOBAR): konkrete Messwerte und klinische Befunde, getrennt von der Situationsbeschreibung
+- **B** — Background: die relevante Vorgeschichte
+- **A** — Assessment: eigene Einschätzung der Situation
+- **R** — Recommendation (SBAR/ISBAR) bzw. Read-back (ISOBAR): konkrete Bitte oder Bestätigungs-Schleife
+
+Der Trainer ist als **Übungsimpuls** konzipiert, nicht als Prüfungsinstrument. Er ersetzt nicht die praktische Anleitung, schafft aber Formulierungssicherheit für die häufigsten Übergabesituationen.
+
+## Verwendung
+
+1. Öffne die Webseite über den [Link oben](https://FlorianLoyns.github.io/isbar-trainer/).
+2. Wähle dein Schema (SBAR, ISBAR oder ISOBAR).
+3. Arbeite dich durch die Schritte jedes Szenarios.
+4. Schau dir nach jedem Szenario die komplette Musterübergabe im gewählten Schema an.
+5. Am Ende bekommst du eine Gesamtauswertung mit Merksatz und Ergebnis pro Szenario.
+
+## Anforderungen
+
+Aktueller Webbrowser (Chrome, Firefox, Safari, Edge). Keine zusätzliche Software nötig.
+
+## Technische Hinweise
+
+- Erstellt mit HTML, CSS und JavaScript — keine Build-Tools, keine Abhängigkeiten.
+- Antwortoptionen werden pro Frage zufällig gemischt.
+- Die Auswertung erfolgt ausschließlich im Browser. Es werden keine Daten gespeichert oder übertragen.
+
+## Impressum
+
+Verantwortlich: Florian Loyns. Pflichtangaben nach § 5 DDG und Kontakt: [Impressum](https://florianloyns.github.io/Impressum/)
+
+## Lizenz
+
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de) · Nutzen, anpassen und teilen – unter Namensnennung, nicht-kommerziell und unter gleichen Bedingungen.
