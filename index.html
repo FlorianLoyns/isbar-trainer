@@ -44,7 +44,59 @@
       --bad:#ffefef; --badb:#d46a6a;
       --letter-bg:#d6ecec; --letter-fg:#0a5c5f;
       --sample:#e6f3f3; --sample-border:#9fc8c8;
+      --card:#ffffff; --border-soft:#dddddd; --tag-bg:#fafafa;
+      --subtle:#6b7280; --subtle2:#374151; --text-soft:#333333;
+      --secondary-bg:#e0e0e0; --secondary-fg:#000000;
+      --info-bg:#f0f7ff; --info-border:#b3d4fc;
+      --success-bg:#f5fff5; --success-border:#6bb36b;
     }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg:#111827; --fg:#e5e7eb; --muted:#1f2937; --border:#374151;
+        --warn:#3a1c1c; --ok:#0d2e1a; --okb:#4a9e5c;
+        --meh:#2a2310; --mehb:#b8892a; --bad:#3a1c1c; --badb:#c05c5c;
+        --letter-bg:#0e2f32; --letter-fg:#5ec4ca;
+        --sample:#0d2829; --sample-border:#1a5558;
+        --card:#1f2937; --border-soft:#374151; --tag-bg:#1f2937;
+        --subtle:#9ca3af; --subtle2:#9ca3af; --text-soft:#d1d5db;
+        --secondary-bg:#374151; --secondary-fg:#e5e7eb;
+        --info-bg:#0f1e35; --info-border:#2d5a9e;
+        --success-bg:#0d2e1a; --success-border:#4a9e5c;
+      }
+    }
+    html.dark {
+      --bg:#111827; --fg:#e5e7eb; --muted:#1f2937; --border:#374151;
+      --warn:#3a1c1c; --ok:#0d2e1a; --okb:#4a9e5c;
+      --meh:#2a2310; --mehb:#b8892a; --bad:#3a1c1c; --badb:#c05c5c;
+      --letter-bg:#0e2f32; --letter-fg:#5ec4ca;
+      --sample:#0d2829; --sample-border:#1a5558;
+      --card:#1f2937; --border-soft:#374151; --tag-bg:#1f2937;
+      --subtle:#9ca3af; --subtle2:#9ca3af; --text-soft:#d1d5db;
+      --secondary-bg:#374151; --secondary-fg:#e5e7eb;
+      --info-bg:#0f1e35; --info-border:#2d5a9e;
+      --success-bg:#0d2e1a; --success-border:#4a9e5c;
+    }
+    html.light {
+      --bg:#ffffff; --fg:#000000; --muted:#f7f7f7; --border:#000000;
+      --warn:#ffefef; --ok:#eaffea; --okb:#6bb36b;
+      --meh:#fff7e6; --mehb:#d39b2e; --bad:#ffefef; --badb:#d46a6a;
+      --letter-bg:#d6ecec; --letter-fg:#0a5c5f;
+      --sample:#e6f3f3; --sample-border:#9fc8c8;
+      --card:#ffffff; --border-soft:#dddddd; --tag-bg:#fafafa;
+      --subtle:#6b7280; --subtle2:#374151; --text-soft:#333333;
+      --secondary-bg:#e0e0e0; --secondary-fg:#000000;
+      --info-bg:#f0f7ff; --info-border:#b3d4fc;
+      --success-bg:#f5fff5; --success-border:#6bb36b;
+    }
+    .icon-btn {
+      position:fixed; top:16px; right:16px; z-index:999;
+      width:38px !important; height:38px !important; padding:0 !important;
+      border-radius:10px; background:var(--muted) !important;
+      border:1px solid rgba(128,128,128,.4) !important;
+      display:grid; place-items:center; color:var(--fg) !important;
+      cursor:pointer; transition:opacity .15s;
+    }
+    .icon-btn:hover { opacity:.75; background:var(--muted) !important; }
     body{
       font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
       background:var(--bg); color:var(--fg);
@@ -64,22 +116,22 @@
 
     .intro{
       border:1px solid var(--border); border-radius:12px; padding:20px;
-      background:#fff; margin: 16px 0;
+      background:var(--card); margin: 16px 0;
     }
 
     .mode-picker h3{ margin:0 0 10px; font-size:15px; }
     .mode-list{ display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; }
     .mode-card{
-      border:2px solid #e5e7eb; border-radius:12px; padding:14px;
-      cursor:pointer; background:#fff;
+      border:2px solid var(--border-soft); border-radius:12px; padding:14px;
+      cursor:pointer; background:var(--card);
       transition: border-color .15s ease, background .15s ease, transform .1s ease;
       text-align:left; font-family:inherit;
     }
     .mode-card:hover{ border-color:var(--accent); background:var(--letter-bg); }
     .mode-card:active{ transform:translateY(1px); }
     .mode-card .name{ font-weight:800; font-size:17px; color:var(--accent); }
-    .mode-card .steps{ font-size:12px; letter-spacing:1.3px; color:#6b7280; margin:4px 0 6px; }
-    .mode-card .desc{ font-size:13px; color:#374151; }
+    .mode-card .steps{ font-size:12px; letter-spacing:1.3px; color:var(--subtle); margin:4px 0 6px; }
+    .mode-card .desc{ font-size:13px; color:var(--subtle2); }
 
     .progress-wrap{ margin:20px 0 8px; }
     .progress-text{ font-size:14px; opacity:.85; margin-bottom:4px; }
@@ -94,7 +146,7 @@
     }
     .scenario-header .label{ font-size:11px; letter-spacing:1.8px; text-transform:uppercase; font-weight:700; color:var(--accent); }
     .scenario-header h2{ margin:4px 0 8px; font-size:20px; }
-    .scenario-header p{ margin:0; color:#333; }
+    .scenario-header p{ margin:0; color:var(--text-soft); }
 
     .step-label{
       display:inline-flex; align-items:center; gap:10px; margin-top:12px;
@@ -113,7 +165,7 @@
     .frage{ font-weight:600; margin-bottom:12px; }
 
     .option{
-      background:#fff; border:1px solid #ddd; border-radius:10px;
+      background:var(--card); border:1px solid var(--border-soft); border-radius:10px;
       padding:12px; margin:8px 0; cursor:pointer; display:flex; gap:10px; align-items:flex-start;
       transition:border-color .2s ease, box-shadow .2s ease;
     }
@@ -126,17 +178,17 @@
       background:var(--accent); color:#fff; transition:background .2s ease; font-family:inherit;
     }
     button:hover{ background:var(--accent-hover); }
-    button.secondary{ background:#e0e0e0; color:#000; }
+    button.secondary{ background:var(--secondary-bg); color:var(--secondary-fg); }
 
     .unbeantwortet{ background-color:var(--warn); border:1px solid #f59a9a; }
 
     .explain{
       display:none; margin-top:12px; border-radius:10px;
-      border:1px solid #ddd; padding:12px; background:#fff;
+      border:1px solid var(--border-soft); padding:12px; background:var(--card);
     }
     .explain .tag{
       display:inline-block; font-size:12px; padding:4px 8px; border-radius:999px; margin-bottom:8px;
-      border:1px solid #ddd; background:#fafafa; font-weight:700;
+      border:1px solid var(--border-soft); background:var(--tag-bg); font-weight:700;
     }
     .tag.ok{ background:var(--ok); border-color:var(--okb); color:#245b24; }
     .tag.bad{ background:var(--bad); border-color:var(--badb); color:#732424; }
@@ -156,10 +208,10 @@
 
     .ergebnis{
       display:none; margin-top:24px; padding:18px; border:1px solid var(--border);
-      border-radius:12px; background:#fff;
+      border-radius:12px; background:var(--card);
     }
     .review-scenario{
-      border:1px solid #eee; border-radius:10px; padding:12px; margin:10px 0; background:#fafafa;
+      border:1px solid var(--border-soft); border-radius:10px; padding:12px; margin:10px 0; background:var(--tag-bg);
     }
 
     .mode-badge{
@@ -171,11 +223,10 @@
     /* Footer (Impressum) – same style as other tools */
     footer {
       max-width: 960px; margin: 20px auto 0; padding: 12px 18px;
-      border-top: 1px solid #e5e7eb;
-      font-size: 13px; color: #6b7280; text-align: center;
+      font-size: 13px; color: var(--muted); text-align: center;
     }
-    footer a { color: inherit; text-decoration: none; }
-    footer a:hover { text-decoration: underline; }
+    footer a { color: inherit; text-decoration: none; transition: opacity .15s; }
+    footer a:hover { opacity: .65; }
 
     @media (max-width:600px){
       body{
@@ -191,7 +242,10 @@
   </style>
 </head>
 <body>
-
+<button class="icon-btn" id="theme-btn" aria-label="Farbschema umschalten">
+  <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+  <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+</button>
 <h1>Übergabe-Trainer</h1>
 <p class="muted small">
   Übe, wie eine klare Patientenübergabe klingt – in deinem bevorzugten Schema. Drei Szenarien, mit sofortigem Feedback und Musterübergabe am Ende.
@@ -815,12 +869,12 @@ function showResult() {
     <p><strong>${level}</strong></p>
     <p>${correct} von ${total} Schritten richtig (${perc}%)</p>
 
-    <div style="background:#f0f7ff; border:1px solid #b3d4fc; border-radius:10px; padding:14px; margin:16px 0;">
+    <div style="background:var(--info-bg); border:1px solid var(--info-border); border-radius:10px; padding:14px; margin:16px 0;">
       <h3 style="margin:0 0 8px 0; font-size:15px;">Dein Tipp</h3>
       <p style="margin:0; font-size:14px;">${tipp}</p>
     </div>
 
-    <div style="background:#f5fff5; border:1px solid #6bb36b; border-radius:10px; padding:14px; margin:16px 0;">
+    <div style="background:var(--success-bg); border:1px solid var(--success-border); border-radius:10px; padding:14px; margin:16px 0;">
       <h3 style="margin:0 0 8px 0; font-size:15px;">Merksatz ${mode}</h3>
       ${merksatzLines}
     </div>
@@ -847,6 +901,28 @@ if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('sw.js').catch(() => {});
   });
 }
+</script>
+<script>
+(function() {
+  function syncThemeIcon() {
+    var isDark = document.documentElement.classList.contains('dark') ||
+      (!document.documentElement.classList.contains('light') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    document.getElementById('theme-icon-sun').style.display = isDark ? 'block' : 'none';
+    document.getElementById('theme-icon-moon').style.display = isDark ? 'none' : 'block';
+  }
+  try { var s = localStorage.getItem('theme'); if (s) document.documentElement.classList.add(s); } catch(e){}
+  syncThemeIcon();
+  document.getElementById('theme-btn').addEventListener('click', function() {
+    var html = document.documentElement;
+    var isDark = html.classList.contains('dark') ||
+      (!html.classList.contains('light') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+    html.classList.remove('dark', 'light');
+    html.classList.add(isDark ? 'light' : 'dark');
+    try { localStorage.setItem('theme', isDark ? 'light' : 'dark'); } catch(e){}
+    syncThemeIcon();
+  });
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', syncThemeIcon);
+})();
 </script>
 
 </body>
