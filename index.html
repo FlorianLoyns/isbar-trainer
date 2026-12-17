@@ -5,24 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#0d7377" />
 
-  <title>Übergabe-Trainer – SBAR · ISBAR · ISOBAR</title>
-  <meta name="description" content="Übergabetraining für die Pflegeausbildung: wähle zwischen SBAR, ISBAR und ISOBAR. Drei praxisnahe Szenarien mit Musterübergabe und sofortigem Feedback.">
-  <link rel="canonical" href="https://florianloyns.github.io/isbar-trainer/">
+  <title>Übergabe-Trainer – SBAR · ISBAR · iSoBAR</title>
+  <meta name="description" content="Übergabetraining für die Pflegeausbildung: wähle zwischen SBAR, ISBAR und iSoBAR. Drei praxisnahe Szenarien mit Musterübergabe und sofortiger Rückmeldung.">
+  <link rel="canonical" href="https://florianloyns.com/isbar-trainer/">
   <meta name="robots" content="index,follow">
 
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://florianloyns.github.io/isbar-trainer/">
-  <meta property="og:title" content="Übergabe-Trainer – SBAR · ISBAR · ISOBAR">
-  <meta property="og:description" content="Strukturierte Patientenübergabe üben – wähle zwischen SBAR, ISBAR und ISOBAR. Drei Szenarien, sofortiges Feedback, Musterübergabe am Ende.">
-  <meta property="og:image" content="https://florianloyns.github.io/isbar-trainer/og-image.png">
+  <meta property="og:url" content="https://florianloyns.com/isbar-trainer/">
+  <meta property="og:title" content="Übergabe-Trainer – SBAR · ISBAR · iSoBAR">
+  <meta property="og:description" content="Strukturierte Patientenübergabe üben: wähle zwischen SBAR, ISBAR und iSoBAR. Drei Szenarien, sofortige Rückmeldung, Musterübergabe am Ende.">
+  <meta property="og:image" content="https://florianloyns.com/isbar-trainer/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="de_DE">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Übergabe-Trainer – SBAR · ISBAR · ISOBAR">
-  <meta name="twitter:description" content="Strukturierte Patientenübergabe üben – wähle zwischen SBAR, ISBAR und ISOBAR. Drei Szenarien, sofortiges Feedback.">
-  <meta name="twitter:image" content="https://florianloyns.github.io/isbar-trainer/og-image.png">
+  <meta name="twitter:title" content="Übergabe-Trainer – SBAR · ISBAR · iSoBAR">
+  <meta name="twitter:description" content="Strukturierte Patientenübergabe üben: wähle zwischen SBAR, ISBAR und iSoBAR. Drei Szenarien, sofortige Rückmeldung.">
+  <meta name="twitter:image" content="https://florianloyns.com/isbar-trainer/og-image.png">
 
   <!-- PWA -->
   <link rel="manifest" href="manifest.json">
@@ -42,865 +42,1252 @@
     font-weight: 100 900; font-style: normal; font-display: swap;
   }
 
-    :root{
-      --bg:#ffffff; --fg:#000000; --muted:#f7f7f7;
-      --accent:#0d7377; --accent-hover:#0a5c5f;
-      --warn:#ffefef; --border:#000000;
-      --ok:#eaffea; --okb:#6bb36b;
-      --meh:#fff7e6; --mehb:#d39b2e;
-      --bad:#ffefef; --badb:#d46a6a;
-      --letter-bg:#d6ecec; --letter-fg:#0a5c5f;
-      --sample:#e6f3f3; --sample-border:#9fc8c8;
-      --card:#ffffff; --border-soft:#dddddd; --tag-bg:#fafafa;
-      --subtle:#6b7280; --subtle2:#374151; --text-soft:#333333;
-      --secondary-bg:#e0e0e0; --secondary-fg:#000000;
-      --info-bg:#f0f7ff; --info-border:#b3d4fc;
-      --success-bg:#f5fff5; --success-border:#6bb36b;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg:#111827; --fg:#e5e7eb; --muted:#1f2937; --border:#374151;
-        --warn:#3a1c1c; --ok:#0d2e1a; --okb:#4a9e5c;
-        --meh:#2a2310; --mehb:#b8892a; --bad:#3a1c1c; --badb:#c05c5c;
-        --letter-bg:#0e2f32; --letter-fg:#5ec4ca;
-        --sample:#0d2829; --sample-border:#1a5558;
-        --card:#1f2937; --border-soft:#374151; --tag-bg:#1f2937;
-        --subtle:#9ca3af; --subtle2:#9ca3af; --text-soft:#d1d5db;
-        --secondary-bg:#374151; --secondary-fg:#e5e7eb;
-        --info-bg:#0f1e35; --info-border:#2d5a9e;
-        --success-bg:#0d2e1a; --success-border:#4a9e5c;
-      }
-    }
-    html.dark {
-      --bg:#111827; --fg:#e5e7eb; --muted:#1f2937; --border:#374151;
-      --warn:#3a1c1c; --ok:#0d2e1a; --okb:#4a9e5c;
-      --meh:#2a2310; --mehb:#b8892a; --bad:#3a1c1c; --badb:#c05c5c;
-      --letter-bg:#0e2f32; --letter-fg:#5ec4ca;
-      --sample:#0d2829; --sample-border:#1a5558;
-      --card:#1f2937; --border-soft:#374151; --tag-bg:#1f2937;
-      --subtle:#9ca3af; --subtle2:#9ca3af; --text-soft:#d1d5db;
-      --secondary-bg:#374151; --secondary-fg:#e5e7eb;
-      --info-bg:#0f1e35; --info-border:#2d5a9e;
-      --success-bg:#0d2e1a; --success-border:#4a9e5c;
-    }
-    html.light {
-      --bg:#ffffff; --fg:#000000; --muted:#f7f7f7; --border:#000000;
-      --warn:#ffefef; --ok:#eaffea; --okb:#6bb36b;
-      --meh:#fff7e6; --mehb:#d39b2e; --bad:#ffefef; --badb:#d46a6a;
-      --letter-bg:#d6ecec; --letter-fg:#0a5c5f;
-      --sample:#e6f3f3; --sample-border:#9fc8c8;
-      --card:#ffffff; --border-soft:#dddddd; --tag-bg:#fafafa;
-      --subtle:#6b7280; --subtle2:#374151; --text-soft:#333333;
-      --secondary-bg:#e0e0e0; --secondary-fg:#000000;
-      --info-bg:#f0f7ff; --info-border:#b3d4fc;
-      --success-bg:#f5fff5; --success-border:#6bb36b;
-    }
-    .icon-btn {
-      position:fixed; top:16px; right:16px; z-index:999;
-      width:38px !important; height:38px !important; padding:0 !important;
-      border-radius:10px; background:var(--muted) !important;
-      border:1px solid rgba(128,128,128,.4) !important;
-      display:grid; place-items:center; color:var(--fg) !important;
-      cursor:pointer; transition:opacity .15s;
-    }
-    .icon-btn:hover { opacity:.75; background:var(--muted) !important; }
-    body{
-      font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-      background:var(--bg); color:var(--fg);
-      padding:20px; max-width:900px; margin:0 auto; line-height:1.55;
-      padding-top: max(20px, env(safe-area-inset-top));
-      padding-bottom: max(20px, env(safe-area-inset-bottom));
-      padding-left: max(20px, env(safe-area-inset-left));
-      padding-right: max(20px, env(safe-area-inset-right));
-      position: relative;
-      -webkit-tap-highlight-color: transparent;
-      touch-action: manipulation;
-      accent-color: var(--accent);
-    }
-    h1{ margin:0 0 8px 0; }
-    /* Platz für den feststehenden Farbschema-Knopf */
-    @media (max-width: 760px) { h1{ padding-right: 52px; } }
-    .muted{ opacity:.85; }
-    .small{ font-size:14px; }
+:root {
+  --teal: #0d7377;
+  --teal-dark: #0a5c5f;
+  --teal-ink: #0a5c5f;
+  --teal-soft: #d6ecec;
+  --teal-light: #e6f3f3;
+  --bg: #f6f8f7;
+  --bg2: #eaf2f1;
+  --card: #ffffff;
+  --ink: #0b1818;
+  --body: #2d3d3d;
+  --muted: #5f6f6f;
+  --border: #e4eae9;
+  --border-strong: #cfd9d8;
+  --ok: #4d7f17;
+  --ok-soft: #eaf3de;
+  --ok-ink: #2d6a0a;
+  --err: #dc2626;
+  --err-soft: #fee2e2;
+  --err-ink: #991b1b;
+  --shadow-card: 0 1px 0 rgba(0,0,0,.02), 0 12px 28px rgba(13,24,24,.08);
+  --shadow-sm: 0 1px 3px rgba(0,0,0,.08);
+  --bar-h: 76px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  html:not(.light) {
+    --teal-ink: #6fd0ca;
+    --bg: #0a1414; --bg2: #0f1c1c; --card: #14252a;
+    --ink: #eef2f1; --body: #b8c2c1; --muted: #93a2a1;
+    --border: #1f3030; --border-strong: #2d4444; --teal-light: #1a3033; --teal-soft: #1e3d3f;
+    --ok: #7cc243; --ok-soft: #13301c; --ok-ink: #a6dc7c;
+    --err: #f87171; --err-soft: #3a1515; --err-ink: #fca5a5;
+    --shadow-card: 0 1px 0 rgba(0,0,0,.4), 0 12px 28px rgba(0,0,0,.35);
+    --shadow-sm: 0 1px 3px rgba(0,0,0,.4);
+    color-scheme: dark;
+  }
+}
+html.dark {
+  --teal-ink: #6fd0ca;
+  --bg: #0a1414; --bg2: #0f1c1c; --card: #14252a;
+  --ink: #eef2f1; --body: #b8c2c1; --muted: #93a2a1;
+  --border: #1f3030; --border-strong: #2d4444; --teal-light: #1a3033; --teal-soft: #1e3d3f;
+  --ok: #7cc243; --ok-soft: #13301c; --ok-ink: #a6dc7c;
+  --err: #f87171; --err-soft: #3a1515; --err-ink: #fca5a5;
+  --shadow-card: 0 1px 0 rgba(0,0,0,.4), 0 12px 28px rgba(0,0,0,.35);
+  --shadow-sm: 0 1px 3px rgba(0,0,0,.4);
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg); color: var(--body);
+  font-size: 16px; line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+button { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+h1, h2, h3 { color: var(--ink); letter-spacing: -.01em; }
+p { margin: 0; }
+.app {
+  max-width: 680px; margin: 0 auto;
+  min-height: 100vh; min-height: 100dvh;
+  padding: env(safe-area-inset-top) max(16px, env(safe-area-inset-right)) env(safe-area-inset-bottom) max(16px, env(safe-area-inset-left));
+  display: flex; flex-direction: column; gap: 14px;
+}
+.ic { width: 18px; height: 18px; flex-shrink: 0; display: block; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:focus-visible { outline: 3px solid var(--teal-ink); outline-offset: 2px; }
+[tabindex="-1"]:focus { outline: none; }
 
-    .intro{
-      border:1px solid var(--border); border-radius:12px; padding:20px;
-      background:var(--card); margin: 16px 0;
-    }
+/* Kopf */
+.topbar {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 12px; padding: 14px 0 4px;
+}
+.brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
+.brand .logo { width: 42px; height: 42px; flex-shrink: 0; filter: drop-shadow(0 3px 6px rgba(13,115,119,.22)); }
+.brand-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.brand-name { margin: 0; font-size: 18px; font-weight: 800; color: var(--ink); letter-spacing: -.02em; line-height: 1.15; }
+.brand-sub { margin: 0; font-size: 12px; color: var(--muted); font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.icon-btn {
+  width: 44px; height: 44px; border-radius: 12px;
+  background: var(--card); border: 1px solid var(--border);
+  display: grid; place-items: center;
+  color: var(--body); cursor: pointer; flex-shrink: 0;
+}
+.icon-btn:active { background: var(--teal-light); }
 
-    .mode-picker h3{ margin:0 0 10px; font-size:15px; }
-    .mode-list{ display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; }
-    .mode-card{
-      border:2px solid var(--border-soft); border-radius:12px; padding:14px;
-      cursor:pointer; background:var(--card);
-      transition: border-color .15s ease, background .15s ease, transform .1s ease;
-      text-align:left; font-family:inherit;
-    }
-    .mode-card:hover{ border-color:var(--accent); background:var(--letter-bg); }
-    .mode-card:active{ transform:translateY(1px); }
-    .mode-card .name{ font-weight:800; font-size:17px; color:var(--accent); }
-    .mode-card .steps{ font-size:12px; letter-spacing:1.3px; color:var(--subtle); margin:4px 0 6px; }
-    .mode-card .desc{ font-size:13px; color:var(--subtle2); }
+/* Ansichten */
+.view { display: flex; flex-direction: column; gap: 14px; }
+.view-head { display: flex; flex-direction: column; gap: 4px; }
+.kicker { font-size: 11.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.kicker.plain { text-transform: none; letter-spacing: .02em; font-size: 13px; }
+.view-title { margin: 0; font-size: 21px; font-weight: 800; line-height: 1.25; }
+.lead { font-size: 16px; color: var(--body); }
 
-    .progress-wrap{ margin:20px 0 8px; }
-    .progress-text{ font-size:14px; opacity:.85; margin-bottom:4px; }
-    progress{ width:100%; height:10px; accent-color: var(--accent); border:0; }
-    progress::-webkit-progress-bar { background: var(--letter-bg); border-radius: 5px; }
-    progress::-webkit-progress-value { background: var(--accent); border-radius: 5px; }
-    progress::-moz-progress-bar { background: var(--accent); }
+.card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 14px; padding: 16px;
+}
 
-    .scenario-header{
-      border:1px solid var(--accent); border-radius:12px; padding:16px 18px;
-      background:var(--sample); margin:12px 0;
-    }
-    .scenario-header .label{ font-size:11px; letter-spacing:1.8px; text-transform:uppercase; font-weight:700; color:var(--accent); }
-    .scenario-header h2{ margin:4px 0 8px; font-size:20px; }
-    .scenario-header p{ margin:0; color:var(--text-soft); }
+/* Buchstaben-Kacheln */
+.letters { display: flex; gap: 6px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
+.lt {
+  width: 30px; height: 30px; border-radius: 8px; flex-shrink: 0;
+  display: grid; place-items: center;
+  background: var(--teal-light); color: var(--teal-ink);
+  font-weight: 800; font-size: 14px; letter-spacing: -.02em;
+  border: 1px solid color-mix(in srgb, var(--teal) 22%, transparent);
+}
 
-    .step-label{
-      display:inline-flex; align-items:center; gap:10px; margin-top:12px;
-      font-size:14px; font-weight:700; color:var(--accent);
-    }
-    .step-letter{
-      display:inline-flex; align-items:center; justify-content:center;
-      width:32px; height:32px; border-radius:50%;
-      background:var(--accent); color:#fff; font-weight:900; font-size:16px;
-    }
+/* Schema- und Szenario-Karten (Auswahl) */
+.pick-list { display: flex; flex-direction: column; gap: 10px; }
+.pick {
+  width: 100%; text-align: left; cursor: pointer;
+  background: var(--card); border: 1.5px solid var(--border);
+  border-radius: 14px; padding: 16px; min-height: 48px;
+  display: flex; flex-direction: column; gap: 8px;
+  box-shadow: var(--shadow-sm);
+  transition: border-color .15s, background .15s, transform .1s;
+}
+.pick:hover { border-color: color-mix(in srgb, var(--teal) 55%, transparent); }
+.pick:active { transform: scale(.99); background: var(--teal-light); }
+.pick-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.pick-name { font-size: 18px; font-weight: 800; color: var(--ink); letter-spacing: -.01em; line-height: 1.25; }
+.pick-meta { font-size: 13px; font-weight: 600; color: var(--muted); }
+.pick-desc { font-size: 15px; line-height: 1.5; color: var(--body); }
+.pick-line { font-size: 15px; color: var(--body); }
+.pick-foot { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--muted); font-weight: 600; }
+.pick-foot .ic { width: 15px; height: 15px; }
+.done-tag {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 12.5px; font-weight: 700; line-height: 1.3;
+  color: var(--ok-ink); background: var(--ok-soft);
+  border: 1px solid color-mix(in srgb, var(--ok) 35%, transparent);
+  padding: 3px 8px; border-radius: 8px;
+}
+.done-tag .ic { width: 14px; height: 14px; }
+.pick.is-done { border-color: color-mix(in srgb, var(--ok) 40%, transparent); }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 12.5px; font-weight: 700; color: var(--teal-ink); background: var(--teal-light);
+  padding: 4px 9px; border-radius: 8px; letter-spacing: .02em;
+}
 
-    .card{
-      border:1px solid var(--border); border-radius:10px; padding:16px;
-      background:var(--muted); margin-top:10px;
-    }
-    .frage{ font-weight:600; margin-bottom:12px; }
+/* Aufklapper Quellen */
+.more { background: var(--card); border: 1px solid var(--border); border-radius: 14px; }
+.more summary {
+  list-style: none; cursor: pointer; min-height: 48px;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 12px 16px; font-weight: 700; color: var(--ink); font-size: 15px;
+  border-radius: 14px;
+}
+.more summary::-webkit-details-marker { display: none; }
+.more summary .ic { transition: transform .2s; color: var(--muted); }
+.more[open] summary .ic { transform: rotate(180deg); }
+.more-body { padding: 0 16px 16px; font-size: 14.5px; line-height: 1.55; }
+.src-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; }
+.src-list strong { color: var(--ink); }
+.note { margin-top: 12px; font-size: 14px; color: var(--muted); }
 
-    .option{
-      background:var(--card); border:1px solid var(--border-soft); border-radius:10px;
-      padding:12px; margin:8px 0; cursor:pointer; display:flex; gap:10px; align-items:flex-start;
-      transition:border-color .2s ease, box-shadow .2s ease;
-    }
-    .option:hover{ border-color:var(--accent); box-shadow:0 1px 0 rgba(0,0,0,.04); }
-    .option input{ margin-top:3px; }
+/* Frage-Ansicht */
+.progress { display: flex; flex-direction: column; gap: 6px; }
+.progress-text { font-size: 13.5px; color: var(--muted); font-weight: 600; font-variant-numeric: tabular-nums; }
+.progress-text strong { color: var(--ink); }
+.bar { height: 6px; background: var(--bg2); border-radius: 3px; overflow: hidden; }
+.bar-fill { height: 100%; width: 0; background: var(--teal); border-radius: 3px; transition: width .3s ease; }
 
-    .controls{ display:flex; gap:12px; margin-top:16px; flex-wrap:wrap; }
-    button{
-      padding:12px 16px; font-size:16px; cursor:pointer; border:none; border-radius:8px;
-      background:var(--accent); color:#fff; transition:background .2s ease; font-family:inherit;
-    }
-    button:hover{ background:var(--accent-hover); }
-    button.secondary{ background:var(--secondary-bg); color:var(--secondary-fg); }
+.case { background: var(--teal-light); border: 1px solid color-mix(in srgb, var(--teal) 25%, transparent); border-radius: 14px; padding: 14px 16px; }
+.case-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.case-head > div { flex: 1 1 170px; min-width: 0; }
+.case-kicker { font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--teal-ink); }
+.case-title { margin: 2px 0 0; font-size: 17px; font-weight: 800; line-height: 1.3; }
+.case-text { margin-top: 10px; font-size: 15.5px; line-height: 1.6; color: var(--body); }
+.case-toggle {
+  flex-shrink: 0; min-height: 44px; padding: 6px 10px;
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+  font-size: 13.5px; font-weight: 700; color: var(--teal-ink); cursor: pointer;
+}
+.case-toggle:active { background: var(--bg2); }
+.case-toggle .ic { width: 16px; height: 16px; transition: transform .2s; }
+.case-toggle[aria-expanded="true"] .ic { transform: rotate(180deg); }
 
-    .unbeantwortet{ background-color:var(--warn); border:1px solid #f59a9a; }
+.stepbar { display: flex; gap: 6px; list-style: none; margin: 0; padding: 0; flex-wrap: wrap; }
+.sb {
+  position: relative; width: 42px; height: 42px; border-radius: 10px;
+  display: grid; place-items: center;
+  background: var(--card); border: 1.5px solid var(--border);
+  font-weight: 800; font-size: 16px; color: var(--muted);
+}
+.sb.is-current { background: var(--teal); border-color: var(--teal); color: #fff; box-shadow: 0 2px 8px rgba(13,115,119,.25); }
+.sb.is-ok { background: var(--ok-soft); border-color: color-mix(in srgb, var(--ok) 45%, transparent); color: var(--ok-ink); }
+.sb.is-bad { background: var(--err-soft); border-color: color-mix(in srgb, var(--err) 45%, transparent); color: var(--err-ink); }
+.sb.is-current.is-ok, .sb.is-current.is-bad { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--teal); }
+.sb-mark {
+  position: absolute; right: -5px; top: -5px; width: 17px; height: 17px; border-radius: 50%;
+  display: none; place-items: center; color: #fff; border: 2px solid var(--bg);
+}
+.sb-mark svg { width: 10px; height: 10px; }
+.sb.is-ok .sb-mark { display: grid; background: var(--ok); }
+.sb.is-bad .sb-mark { display: grid; background: var(--err); }
+html.dark .sb.is-ok .sb-mark, html.dark .sb.is-bad .sb-mark { color: #0a1414; }
+@media (prefers-color-scheme: dark) { html:not(.light) .sb.is-ok .sb-mark, html:not(.light) .sb.is-bad .sb-mark { color: #0a1414; } }
 
-    .explain{
-      display:none; margin-top:12px; border-radius:10px;
-      border:1px solid var(--border-soft); padding:12px; background:var(--card);
-    }
-    .explain .tag{
-      display:inline-block; font-size:12px; padding:4px 8px; border-radius:999px; margin-bottom:8px;
-      border:1px solid var(--border-soft); background:var(--tag-bg); font-weight:700;
-    }
-    .tag.ok{ background:var(--ok); border-color:var(--okb); color:#245b24; }
-    .tag.bad{ background:var(--bad); border-color:var(--badb); color:#732424; }
+.quiz-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 16px; padding: 18px 16px;
+  box-shadow: var(--shadow-card);
+  display: flex; flex-direction: column; gap: 14px;
+}
+.step-head { display: flex; align-items: center; gap: 12px; }
+.step-tile {
+  width: 46px; height: 46px; border-radius: 12px; flex-shrink: 0;
+  display: grid; place-items: center; background: var(--teal); color: #fff;
+  font-weight: 800; font-size: 22px;
+}
+.step-name { font-size: 17px; font-weight: 800; color: var(--ink); line-height: 1.25; }
+.step-sub { font-size: 14px; color: var(--muted); line-height: 1.35; }
+.question { margin: 0; font-size: 17px; font-weight: 700; color: var(--ink); line-height: 1.4; }
 
-    .sample-box{
-      background:var(--sample); border:1px solid var(--sample-border);
-      border-radius:12px; padding:16px; margin:16px 0;
-    }
-    .sample-box h3{ margin:0 0 10px; font-size:16px; color:var(--accent); }
-    .sample-line{ margin:6px 0; display:flex; gap:10px; align-items:flex-start; }
-    .sample-line .l{
-      flex:0 0 32px; height:26px; border-radius:6px;
-      background:var(--accent); color:#fff;
-      display:flex; align-items:center; justify-content:center; font-weight:900; font-size:13px;
-    }
-    .sample-line .t{ flex:1; font-size:14.5px; line-height:1.5; }
+.options { display: flex; flex-direction: column; gap: 8px; }
+.opt {
+  width: 100%; text-align: left; cursor: pointer;
+  display: flex; align-items: flex-start; gap: 12px;
+  min-height: 56px; padding: 13px 14px;
+  background: var(--bg2); border: 1.5px solid transparent; border-radius: 12px;
+  font-size: 15.5px; line-height: 1.5; color: var(--ink);
+  transition: background .15s, border-color .15s, opacity .15s;
+}
+.opt:hover { border-color: color-mix(in srgb, var(--teal) 45%, transparent); }
+.opt:active { transform: scale(.99); }
+.opt-dot {
+  width: 22px; height: 22px; border-radius: 50%; flex-shrink: 0; margin-top: 1px;
+  border: 2px solid var(--border-strong); background: var(--card);
+  display: grid; place-items: center;
+}
+.opt-dot::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: transparent; }
+.opt-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; overflow-wrap: anywhere; hyphens: auto; -webkit-hyphens: auto; }
+.opt[aria-checked="true"] { background: var(--teal-light); border-color: var(--teal); }
+.opt[aria-checked="true"] .opt-dot { border-color: var(--teal); }
+.opt[aria-checked="true"] .opt-dot::after { background: var(--teal); }
+.opt-status { display: none; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; }
+.opt-status .ic { width: 16px; height: 16px; }
+.options.checked .opt { cursor: default; transform: none; }
+.options.checked .opt:hover { border-color: transparent; }
+.opt.is-ok, .options.checked .opt.is-ok:hover { background: var(--ok-soft); border-color: color-mix(in srgb, var(--ok) 55%, transparent); }
+.opt.is-bad, .options.checked .opt.is-bad:hover { background: var(--err-soft); border-color: color-mix(in srgb, var(--err) 55%, transparent); }
+.opt.is-best, .options.checked .opt.is-best:hover { background: var(--card); border: 1.5px dashed color-mix(in srgb, var(--ok) 70%, transparent); }
+.opt.is-ok .opt-status, .opt.is-bad .opt-status, .opt.is-best .opt-status { display: inline-flex; }
+.opt.is-ok .opt-status, .opt.is-best .opt-status { color: var(--ok-ink); }
+.opt.is-bad .opt-status { color: var(--err-ink); }
+.opt.is-ok .opt-dot { border-color: var(--ok); } .opt.is-ok .opt-dot::after { background: var(--ok); }
+.opt.is-bad .opt-dot { border-color: var(--err); } .opt.is-bad .opt-dot::after { background: var(--err); }
+.opt.is-dim { opacity: .55; }
 
-    .ergebnis{
-      display:none; margin-top:24px; padding:18px; border:1px solid var(--border);
-      border-radius:12px; background:var(--card);
-    }
-    .review-scenario{
-      border:1px solid var(--border-soft); border-radius:10px; padding:12px; margin:10px 0; background:var(--tag-bg);
-    }
+.dialog { display: flex; flex-direction: column; gap: 4px; }
+.dialog .who { font-weight: 700; color: var(--teal-ink); margin-right: 4px; }
 
-    .mode-badge{
-      display:inline-block; padding:4px 10px; border-radius:999px;
-      background:var(--letter-bg); color:var(--letter-fg);
-      font-weight:800; font-size:12px; letter-spacing:1px; margin-right:8px;
-    }
+.res {
+  border-radius: 14px; border: 1px solid var(--border);
+  padding: 13px 14px; display: flex; flex-direction: column; gap: 8px;
+  scroll-margin-top: 16px; scroll-margin-bottom: calc(var(--bar-h) + 16px);
+  animation: fadeInUp .3s ease both;
+}
+.res.ok  { background: var(--ok-soft);  border-color: color-mix(in srgb, var(--ok) 35%, transparent); }
+.res.err { background: var(--err-soft); border-color: color-mix(in srgb, var(--err) 35%, transparent); }
+.res-head { display: flex; align-items: center; gap: 9px; }
+.res-head .ic { width: 19px; height: 19px; }
+.res.ok .res-head .ic { color: var(--ok); }
+.res.err .res-head .ic { color: var(--err); }
+.res-title { font-size: 16px; font-weight: 800; color: var(--ink); }
+.res-body { font-size: 15.5px; line-height: 1.55; color: var(--body); }
+.res-better { font-size: 15.5px; line-height: 1.55; color: var(--ink); background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+.res-better-label { display: block; font-weight: 800; font-size: 13px; color: var(--ok-ink); margin-bottom: 2px; }
+.res-hint { font-size: 15px; line-height: 1.55; color: var(--body); background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
-    /* Footer (Impressum) – same style as other tools */
-    footer {
-      max-width: 960px; margin: 20px auto 0; padding: 12px 18px;
-      font-size: 13px; color: var(--muted); text-align: center;
-    }
-    footer a { color: inherit; text-decoration: none; transition: opacity .15s; }
-    footer a:hover { opacity: .65; }
+/* Aktionsleiste */
+.actionbar {
+  position: sticky; bottom: 0; z-index: 5;
+  margin: 0 -16px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border-top: 1px solid var(--border);
+  display: flex; gap: 8px;
+}
+.btn {
+  flex: 1 1 0; min-width: 0; min-height: 52px; padding: 12px 16px;
+  background: var(--teal); color: #fff; border: 0; border-radius: 14px;
+  font-size: 16px; font-weight: 700; letter-spacing: -.01em; line-height: 1.25; text-align: center; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  transition: background .15s, opacity .15s, transform .1s;
+}
+.btn:hover { background: var(--teal-dark); }
+.btn:active { transform: scale(.985); }
+.btn:disabled { background: var(--bg2); color: var(--muted); cursor: not-allowed; font-weight: 600; transform: none; }
+.btn.secondary { background: var(--card); color: var(--body); border: 1px solid var(--border); flex: 0 1 auto; }
+.btn.secondary:hover { background: var(--teal-light); }
+.btn.grow { flex: 1 1 0; }
+.btn .ic { width: 18px; height: 18px; }
 
-    @media (max-width:600px){
-      body{
-        padding:12px;
-        padding-top: max(12px, env(safe-area-inset-top));
-        padding-bottom: max(12px, env(safe-area-inset-bottom));
-        padding-left: max(12px, env(safe-area-inset-left));
-        padding-right: max(12px, env(safe-area-inset-right));
-      }
-      button{ width:100%; }
-      .controls{ gap:8px; }
-    }
+/* Musterübergabe */
+.sample { display: flex; flex-direction: column; gap: 12px; }
+.sample-line { display: flex; gap: 12px; align-items: flex-start; }
+.sample-line .lt { width: 34px; height: 34px; font-size: 16px; flex-shrink: 0; background: var(--teal); color: #fff; border-color: var(--teal); }
+.sample-text { flex: 1; min-width: 0; font-size: 16px; line-height: 1.6; color: var(--ink); padding-top: 4px; }
+.sample-name { display: block; font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); margin-bottom: 1px; }
+
+/* Ergebnis */
+.end-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 16px; padding: 22px 18px 18px;
+  box-shadow: var(--shadow-card);
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  text-align: center;
+}
+.end-score { font-size: 44px; font-weight: 800; letter-spacing: -.03em; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
+.end-score small { font-size: 22px; color: var(--muted); font-weight: 700; }
+.end-score-label { font-size: 14px; color: var(--muted); }
+.end-rating { font-size: 17px; font-weight: 700; color: var(--ink); line-height: 1.4; }
+.tip { background: var(--teal-light); border: 1px solid color-mix(in srgb, var(--teal) 25%, transparent); border-radius: 14px; padding: 14px 16px; }
+.tip h3, .card h3 { margin: 0 0 6px; font-size: 15px; font-weight: 800; }
+.row-list { display: flex; flex-direction: column; gap: 12px; }
+.sc-row { display: flex; flex-direction: column; gap: 8px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+.sc-row:last-child { border-bottom: 0; padding-bottom: 0; }
+.sc-row-head { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.sc-row-title { font-weight: 700; color: var(--ink); font-size: 15px; }
+.sc-row-score { font-size: 14px; color: var(--muted); font-weight: 600; font-variant-numeric: tabular-nums; }
+.stepbar.small .sb { width: 36px; height: 36px; font-size: 14px; border-radius: 9px; }
+.memo { display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.memo li { display: flex; gap: 10px; align-items: center; font-size: 15px; }
+.memo strong { color: var(--ink); }
+.memo-note { margin-top: 12px; font-size: 15px; }
+
+.footer {
+  text-align: center; font-size: 12px; color: var(--muted);
+  padding: 10px 4px 16px; line-height: 1.6; margin-top: auto;
+}
+.footer a { color: var(--muted); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; transition: opacity .15s; }
+.footer a:hover { opacity: .65; }
+
+@media (min-width: 720px) {
+  .app { padding-left: 24px; padding-right: 24px; }
+  .actionbar { margin: 0 -24px; padding-left: 24px; padding-right: 24px; }
+  .view-title { font-size: 23px; }
+}
+@media (max-width: 360px) {
+  .opt { padding: 12px; gap: 10px; font-size: 15px; }
+  .btn { padding: 12px 12px; font-size: 15px; }
+  .sb { width: 38px; height: 38px; }
+  .quiz-card { padding: 16px 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
   </style>
 </head>
 <body>
-<button class="icon-btn" id="theme-btn" aria-label="Farbschema umschalten">
-  <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-  <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-</button>
-<h1>Übergabe-Trainer</h1>
-<p class="muted small">
-  Übe, wie eine klare Patientenübergabe klingt – in deinem bevorzugten Schema. Drei Szenarien, mit sofortigem Feedback und Musterübergabe am Ende.
-</p>
+<div class="app">
 
-<div class="intro" id="introBox">
-  <div class="mode-picker">
-    <h3>Welches Schema möchtest du üben?</h3>
-    <div class="mode-list">
-      <button class="mode-card" data-mode="SBAR" type="button">
-        <div class="name">SBAR</div>
-        <div class="steps">4 SCHRITTE · S–B–A–R</div>
-        <div class="desc">Das klassische Kurz-Schema ohne Vorstellung.</div>
-      </button>
-      <button class="mode-card" data-mode="ISBAR" type="button">
-        <div class="name">ISBAR</div>
-        <div class="steps">5 SCHRITTE · I–S–B–A–R</div>
-        <div class="desc">Mit Identifikation am Anfang – der Standard in Deutschland.</div>
-      </button>
-      <button class="mode-card" data-mode="ISOBAR" type="button">
-        <div class="name">ISOBAR</div>
-        <div class="steps">6 SCHRITTE · I–S–O–B–A–R</div>
-        <div class="desc">Mit getrennten Observations und Read-back am Ende – Patientensicherheit.</div>
-      </button>
+  <!-- Symbole im Stil von Lucide (https://lucide.dev), ISC-Lizenz, © Lucide Contributors -->
+  <header class="topbar">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="hd-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a9c98"/><stop offset=".58" stop-color="#0f6b6a"/><stop offset="1" stop-color="#083f40"/></linearGradient><radialGradient id="hd-sh" cx=".25" cy=".18" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect width="64" height="64" rx="12" fill="url(#hd-bg)"/><rect width="64" height="64" rx="12" fill="url(#hd-sh)"/><g transform="translate(12 12) scale(1.6667)" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/><path d="M7 7h8"/><path d="M7 11h10"/><path d="M7 15h6"/></g></svg>
+      <div class="brand-text">
+        <h1 class="brand-name">Übergabe-Trainer</h1>
+        <p class="brand-sub">SBAR · ISBAR · iSoBAR üben</p>
+      </div>
     </div>
-  </div>
+    <button class="icon-btn" id="theme-btn" type="button" aria-label="Farbschema umschalten">
+      <svg id="theme-icon-sun" class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      <svg id="theme-icon-moon" class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. Start: Schema wählen -->
+    <section class="view" id="view-start" aria-labelledby="start-title">
+      <div class="view-head">
+        <h2 class="view-title" id="start-title" tabindex="-1">Welches Schema möchtest du üben?</h2>
+        <p class="lead">Wähle ein Schema und übe in drei Fällen, wie eine klare Übergabe klingt.</p>
+      </div>
+      <div class="pick-list" id="schema-list"></div>
+      <details class="more">
+        <summary>Woher kommen die Schemata?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="more-body">
+          <ul class="src-list">
+            <li><strong>SBAR:</strong> von Dossow V, Zwißler B. Empfehlung der DGAI zur strukturierten Patientenübergabe in der perioperativen Phase – Das SBAR-Konzept. 2016, 2. Auflage 2022.</li>
+            <li><strong>ISBAR:</strong> Hunter New England Health. ISBAR revisited: Identifying and Solving BARriers to effective clinical handover. 2009 (Australian Commission on Safety and Quality in Health Care).</li>
+            <li><strong>iSoBAR:</strong> Porteous JM, Stewart-Wynne EG, Connolly M, Crommelin PF. iSoBAR – a concept and handover checklist. Med J Aust 2009; 190 (11): S152–S156.</li>
+            <li><strong>Freiheitsentziehende Maßnahmen:</strong> § 1831 BGB.</li>
+            <li><strong>Demenz und Delir:</strong> S3-Leitlinie Demenzen (DGN, DGPPN), AWMF-Register 038-013.</li>
+          </ul>
+          <p class="note">Die Fälle sind erfunden. Sie ersetzen keine Anleitung in der Praxis.</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- 2. Szenario-Auswahl -->
+    <section class="view" id="view-pick" aria-labelledby="pick-title" hidden>
+      <div class="view-head">
+        <span class="kicker plain" id="pick-kicker"></span>
+        <h2 class="view-title" id="pick-title" tabindex="-1">Wähle ein Szenario</h2>
+      </div>
+      <div class="pick-list" id="scenario-list"></div>
+      <button class="btn secondary" type="button" id="pick-result" hidden>Bisheriges Ergebnis ansehen</button>
+      <div class="actionbar">
+        <button class="btn secondary" type="button" id="pick-back"></button>
+        <button class="btn" type="button" id="pick-all">Alle drei nacheinander</button>
+      </div>
+    </section>
+
+    <!-- 3. Frage -->
+    <section class="view" id="view-quiz" aria-labelledby="q-text" hidden>
+      <div class="progress">
+        <div class="progress-text" id="q-progress" aria-live="polite"></div>
+        <div class="bar" role="progressbar" aria-label="Fortschritt" aria-valuemin="0" aria-valuemax="100" id="q-bar"><div class="bar-fill" id="q-bar-fill"></div></div>
+      </div>
+
+      <div class="case" id="q-case">
+        <div class="case-head">
+          <div>
+            <div class="case-kicker" id="q-case-kicker"></div>
+            <h2 class="case-title" id="q-case-title"></h2>
+          </div>
+          <button class="case-toggle" type="button" id="q-case-toggle" aria-expanded="true" aria-controls="q-case-text"><span id="q-case-toggle-label">Fall ausblenden</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        </div>
+        <p class="case-text" id="q-case-text"></p>
+      </div>
+
+      <ol class="stepbar" id="q-stepbar" aria-label="Schritte"></ol>
+
+      <div class="quiz-card">
+        <div class="step-head">
+          <div class="step-tile" id="q-tile" aria-hidden="true"></div>
+          <div>
+            <div class="step-name" id="q-step-name"></div>
+            <div class="step-sub" id="q-step-sub"></div>
+          </div>
+        </div>
+        <p class="question" id="q-text" tabindex="-1"></p>
+        <div class="options" id="q-options" role="radiogroup" aria-labelledby="q-text"></div>
+        <div id="q-feedback" aria-live="polite"></div>
+      </div>
+
+      <div class="actionbar">
+        <button class="btn secondary" type="button" id="q-back"></button>
+        <button class="btn" type="button" id="q-primary">Antwort prüfen</button>
+      </div>
+    </section>
+
+    <!-- 4. Musterübergabe nach einem Szenario -->
+    <section class="view" id="view-sample" aria-labelledby="s-title" hidden>
+      <div class="view-head">
+        <span class="kicker" id="s-kicker"></span>
+        <h2 class="view-title" id="s-title" tabindex="-1">Musterübergabe</h2>
+        <p class="lead" id="s-lead"></p>
+      </div>
+      <div class="card sample" id="s-sample"></div>
+      <div class="card">
+        <h3>Dein Ergebnis in diesem Szenario</h3>
+        <p class="sc-row-score" id="s-score"></p>
+        <ol class="stepbar small" id="s-stepbar" aria-label="Deine Schritte" style="margin-top:10px"></ol>
+      </div>
+      <div class="actionbar">
+        <button class="btn secondary" type="button" id="s-overview">Zur Übersicht</button>
+        <button class="btn" type="button" id="s-next">Nächstes Szenario</button>
+      </div>
+    </section>
+
+    <!-- 5. Ergebnis -->
+    <section class="view" id="view-result" aria-labelledby="r-title" hidden>
+      <div class="end-card">
+        <span class="kicker plain" id="r-kicker"></span>
+        <h2 class="sr-only" id="r-title" tabindex="-1">Ergebnis</h2>
+        <div class="end-score" id="r-score"></div>
+        <div class="end-score-label" id="r-score-label"></div>
+        <p class="end-rating" id="r-rating"></p>
+      </div>
+      <div class="tip">
+        <h3>Tipp</h3>
+        <p id="r-tip"></p>
+      </div>
+      <div class="card">
+        <h3>Ergebnis je Szenario</h3>
+        <div class="row-list" id="r-rows" style="margin-top:10px"></div>
+      </div>
+      <div class="card">
+        <h3 id="r-memo-title"></h3>
+        <ul class="memo" id="r-memo" style="margin-top:10px"></ul>
+        <p class="memo-note">Read back heißt: Wer eine Information oder Anordnung bekommt, wiederholt sie, und die andere Seite bestätigt.</p>
+      </div>
+      <div class="actionbar">
+        <button class="btn secondary grow" type="button" id="r-other">Anderes Schema</button>
+        <button class="btn" type="button" id="r-again">Noch einmal</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <a href="https://florianloyns.com/Impressum/" target="_blank" rel="noopener noreferrer">Impressum</a>
+  </footer>
 </div>
-
-<div id="trainerApp" style="display:none;">
-  <div class="progress-wrap" aria-live="polite">
-    <div class="progress-text" id="progressText">Szenario 1 · Schritt 1 von 5</div>
-    <progress id="progressBar" max="15" value="1"></progress>
-  </div>
-
-  <div class="scenario-header" id="scenarioHeader">
-    <div class="label" id="scenarioLabel"></div>
-    <h2 id="scenarioTitle"></h2>
-    <p id="scenarioContext"></p>
-  </div>
-
-  <div class="step-label">
-    <span class="step-letter" id="stepLetter">I</span>
-    <span id="stepName">Identification</span>
-  </div>
-
-  <div class="card" id="frageCard">
-    <div class="frage" id="frageText"></div>
-    <form id="formAntworten" role="radiogroup" aria-labelledby="frageText"></form>
-    <div class="explain" id="explainBox" aria-live="polite">
-      <div class="tag" id="explainTag"></div>
-      <div id="explainText"></div>
-    </div>
-  </div>
-
-  <div id="sampleWrap"></div>
-
-  <div class="controls">
-    <button class="secondary" id="btnZurueck" type="button">Zurück</button>
-    <button id="btnWeiter" type="button">Antwort prüfen</button>
-    <button id="btnAuswerten" type="button" style="display:none;">Auswerten</button>
-  </div>
-</div>
-
-<div class="ergebnis" id="ergebnisBox"></div>
-
-<footer>
-  <a href="https://florianloyns.com/Impressum/" target="_blank" rel="noopener noreferrer">Impressum</a>
-</footer>
 
 <script>
-/* ===== Step definitions ===== */
-const STEP_DEFS = {
-  I:  { letter:"I", name:"Identification",   q:"Wie eröffnest du die Übergabe?" },
-  S:  { letter:"S", name:"Situation",        q:"Was ist die aktuelle Situation?" },
-  O:  { letter:"O", name:"Observations",     q:"Welche aktuellen Werte und Beobachtungen nennst du?" },
-  B:  { letter:"B", name:"Background",       q:"Welcher Hintergrund ist jetzt wichtig?" },
-  A:  { letter:"A", name:"Assessment",       q:"Wie klingt deine eigene Einschätzung?" },
-  R:  { letter:"R", name:"Recommendation",   q:"Was schlägst du vor?" },
-  RB: { letter:"R", name:"Read-back",        q:"Wie schließt du die Übergabe ab, damit nichts verloren geht?" }
+/* ===== Schemata ===== */
+const STEPS = {
+  I:  { l: "I", name: "Identify",       sub: "Wer spricht, über wen",                  q: "Wie beginnst du?" },
+  S:  { l: "S", name: "Situation",      sub: "Was ist jetzt los",                      q: "Was ist jetzt los?" },
+  O:  { l: "O", name: "Observations",   sub: "Aktuelle Werte und Beobachtungen",       q: "Welche Werte und Beobachtungen nennst du?" },
+  B:  { l: "B", name: "Background",     sub: "Was muss man zur Vorgeschichte wissen",  q: "Welcher Hintergrund ist jetzt wichtig?" },
+  A:  { l: "A", name: "Assessment",     sub: "Meine Einschätzung",                     q: "Wie lautet deine Einschätzung?" },
+  R:  { l: "R", name: "Recommendation", sub: "Was ich brauche oder vorschlage",        q: "Was brauchst du, was schlägst du vor?" },
+  AP: { l: "A", name: "Agreed plan",    sub: "Was wir vereinbaren",                    q: "Was haltet ihr gemeinsam fest?" },
+  RB: { l: "R", name: "Read back",      sub: "Wiederholen und bestätigen lassen",      q: "Wie sicherst du ab, dass alles richtig angekommen ist?" }
 };
 
-const MODES = {
-  SBAR:   ["S","B","A","R"],
-  ISBAR:  ["I","S","B","A","R"],
-  ISOBAR: ["I","S","O","B","A","RB"]
-};
+const SCHEMAS = [
+  { id: "SBAR",   keys: ["S", "B", "A", "R"],
+    desc: "Das Grundschema in vier Schritten. Die DGAI empfiehlt es seit 2016 für Übergaben rund um Operationen." },
+  { id: "ISBAR",  keys: ["I", "S", "B", "A", "R"],
+    desc: "SBAR mit Vorstellung am Anfang: Wer spricht, von wo, über wen. Am Telefon unverzichtbar." },
+  { id: "iSoBAR", keys: ["I", "S", "O", "B", "AP", "RB"],
+    desc: "Mit eigenem Schritt für Messwerte, einem vereinbarten Plan und Rückbestätigung am Ende." }
+];
 
-/* ===== Scenario data ===== */
-const scenarios = [
+function optsFor(s, key) {
+  const id = state.schema.id;
+  return s.answers[key].map(o => (o.alt && o.alt[id]) ? Object.assign({}, o, o.alt[id]) : o);
+}
+const HINT_O_ISO = "Bei iSoBAR stehen die vollständigen Werte hier. In der Situation reicht dann der Anlass in einem Satz.";
+
+const RATINGS = [
+  { min: 80, text: "Deine Übergabe sitzt.", tip: "Mach im Alltag kurze Pausen zwischen den Schritten. Dann kann die andere Seite folgen." },
+  { min: 55, text: "Die Struktur wird klarer.", tip: "Achte darauf, Situation, Hintergrund und Einschätzung zu trennen: Was ist jetzt, was war vorher, was denke ich." },
+  { min: 0,  text: "Das braucht Übung, wie bei allen.", tip: "Geh vor dem Anruf die Buchstaben im Kopf durch und leg dir zu jedem einen Satz zurecht." }
+];
+
+/* ===== Szenarien ===== */
+const SCENARIOS = [
   {
-    label: "Szenario 1 · Postoperative Verschlechterung",
-    title: "Telefonat mit der diensthabenden Ärztin",
-    context: "Du bist Auszubildende:r im 3. Ausbildungsjahr der generalistischen Pflege, Spätdienst Station 3B. Herr Müller, 72 Jahre, Zimmer 308, wurde heute Morgen hemikolektomiert. Seit einer Stunde: RR-Abfall (aktuell 95/55), Puls 110, Schmerzen 8/10, sichtlich unruhig. Du entscheidest: Anruf bei der Diensthabenden.",
+    kicker: "Szenario 1 · Verschlechterung nach Operation",
+    topic: "Verschlechterung nach Operation",
+    title: "Anruf bei der diensthabenden Ärztin",
+    context: "Spätdienst auf Station 3B. Du bist Auszubildende im dritten Jahr. Herr Müller, 72 Jahre, Zimmer 308, hat heute Vormittag eine Hemikolektomie bekommen. Seit einer Stunde fällt der Blutdruck, aktuell 95/55 mmHg, Puls 110, Schmerzen 8 von 10, er ist unruhig und schwitzt. Du hast mit deiner Praxisanleiterin gesprochen. Sie bleibt beim Patienten, du rufst die Diensthabende an.",
     answers: {
       I: [
-        { text:"Guten Abend, hier ist Anna Meier, Pflege Station 3B. Ich rufe wegen Herrn Müller, Zimmer 308.", correct:true,
-          fb:"Genau. Name, Rolle, Station, Patient – in zwei Sätzen weiß die Ärztin, mit wem sie spricht und um wen es geht." },
-        { text:"Hallo, können Sie kommen? Der Patient geht uns ab.", correct:false,
-          fb:"Zu früh: das ist eigentlich Recommendation. Die Ärztin weiß noch nicht, wer anruft." },
-        { text:"Also der Müller, 72, hatte heute eine OP, und jetzt ist der Blutdruck weg.", correct:false,
-          fb:"Du rutschst direkt in Background und Situation. Die Ärztin hat keine Chance, den Kontext einzuordnen." },
-        { text:"Hi, sind Sie gerade frei?", correct:false,
-          fb:"Höflich, aber null Information. Das ist kein strukturierter Einstieg." }
+        { correct: true, text: "Guten Abend, hier ist Anna Meier, Auszubildende auf Station 3B. Ich rufe wegen Herrn Müller an, 72 Jahre, Zimmer 308.", fb: "Name, Funktion, Station, Patient. Die Ärztin weiß nach zwei Sätzen, wer spricht und um wen es geht." },
+        { text: "Hallo, können Sie kommen? Dem Patienten geht es schlecht.", fb: "Das ist schon die Bitte. Die Ärztin weiß noch nicht, wer anruft und von welcher Station." },
+        { text: "Also der Müller, 72, hatte heute eine OP, und jetzt ist der Blutdruck im Keller.", fb: "Du springst direkt in Hintergrund und Situation. Erst vorstellen." },
+        { text: "Hi, haben Sie gerade kurz Zeit?", fb: "Höflich, aber ohne Information. Sag, wer du bist und um wen es geht." }
       ],
       S: [
-        { text:"Seit einer Stunde fällt der Blutdruck, aktuell 95/55, Puls 110, Schmerzen 8 von 10, er ist unruhig.", correct:true,
-          fb:"Perfekt. Knappe, präzise Zahlen und beobachtete Befunde – genau das, was die Ärztin für die Priorisierung braucht." },
-        { text:"Er wurde heute Morgen operiert, Hemikolektomie, Vorerkrankungen KHK.", correct:false,
-          fb:"Das ist Background, nicht Situation. In Situation gehört, was jetzt gerade ist." },
-        { text:"Ich glaube, das wird eine Nachblutung.", correct:false,
-          fb:"Das ist Assessment – zu früh. In Situation zuerst die beobachtbaren Befunde." },
-        { text:"Dem Patienten geht es nicht gut, kann man so sagen.", correct:false,
-          fb:"Zu unspezifisch. Zahlen und Beobachtungen machen die Dringlichkeit greifbar." }
+        { correct: true, text: "Seit einer Stunde fällt sein Blutdruck, jetzt 95 zu 55, Puls 110. Er hat starke Schmerzen, 8 von 10, und ist unruhig.", fb: "Kurz und mit Zahlen. So kann die Ärztin die Dringlichkeit einschätzen.", alt: { SBAR: { text: "Hier ist Anna Meier, Auszubildende auf Station 3B. Es geht um Herrn Müller, Zimmer 308. Seit einer Stunde fällt sein Blutdruck, jetzt 95 zu 55, Puls 110. Er hat starke Schmerzen, 8 von 10, und ist unruhig.", fb: "Bei SBAR gehört die Vorstellung mit in die Situation. Danach kurz und mit Zahlen, was jetzt los ist." }, iSoBAR: { text: "Seit einer Stunde geht es ihm schlechter: Der Blutdruck fällt, er hat starke Schmerzen und ist unruhig.", fb: "Der Anlass in einem Satz. Die genauen Werte folgen im nächsten Schritt." } } },
+        { text: "Er wurde heute Vormittag operiert, Hemikolektomie, er hat eine KHK.", fb: "Das ist Hintergrund. In der Situation steht, was jetzt ist." },
+        { text: "Ich glaube, das ist eine Nachblutung.", fb: "Das ist deine Einschätzung und kommt später. Erst sagen, was du beobachtest." },
+        { text: "Dem Patienten geht es irgendwie nicht gut.", fb: "Zu ungenau. Zahlen und Beobachtungen machen klar, wie dringend es ist." }
       ],
       O: [
-        { text:"Aktuelle Vitalzeichen: RR 95/55, Puls 110, SpO₂ 96%, Temperatur 37,2°C, GCS 15. Er schwitzt stark, Bauch ist gespannt.", correct:true,
-          fb:"Vollständige Vitalzeichen plus klinische Beobachtungen. Genau das, was die Ärztin für die Priorisierung braucht." },
-        { text:"Er sieht richtig schlecht aus, das spüre ich einfach.", correct:false,
-          fb:"Zu narrativ. Observations bedeutet Messwerte und konkrete klinische Befunde." },
-        { text:"Vor einer Stunde waren die Werte noch okay.", correct:false,
-          fb:"Das ist ein Vergleich zur Situation. Observations meint: was ist JETZT messbar?" },
-        { text:"Ich hab nur eben kurz den Blutdruck gemessen.", correct:false,
-          fb:"Nur ein Wert reicht nicht. Bei Verschlechterung brauchen wir das komplette Set." }
+        { correct: true, text: "Blutdruck 95 zu 55, vor einer Stunde 130 zu 80. Puls 110, Sauerstoffsättigung 96 Prozent, Temperatur 37,2. Er ist wach und orientiert, schwitzt stark, der Bauch ist gespannt.", fb: "Vollständige Werte mit Vergleich, dazu das, was du siehst und tastest." },
+        { text: "Er sieht richtig schlecht aus, das spüre ich.", fb: "Dein Eindruck ist wichtig, ersetzt aber keine Messwerte." },
+        { text: "Vor einer Stunde waren die Werte noch in Ordnung.", fb: "Der Verlauf ist wichtig, aber ohne Zahlen bleibt er leer. Nenne die aktuellen Werte und die Vergleichswerte." },
+        { text: "Ich habe eben nur kurz den Blutdruck gemessen.", fb: "Ein Wert reicht bei einer Verschlechterung nicht. Miss alle Vitalzeichen, bevor du anrufst." }
       ],
       B: [
-        { text:"72 Jahre, Aufnahme wegen Kolonkarzinom, heute Vormittag Hemikolektomie. Vorerkrankungen KHK und Diabetes Typ 2, keine Antikoagulation.", correct:true,
-          fb:"Sauber: Alter, Aufnahmegrund, OP, relevante Vorerkrankungen, Medikation. Kurz und alles Relevante zur Einordnung dabei." },
-        { text:"Vor einem Monat war er schon mal hier wegen einer Pneumonie.", correct:false,
-          fb:"Irrelevant für die aktuelle Situation. Background heißt: was passt zu dem, was jetzt los ist." },
-        { text:"Er wirkt richtig besorgt wegen der OP.", correct:false,
-          fb:"Das gehört eher zur Assessment-Ebene. Hintergrund meint medizinisch-pflegerisch Relevantes." },
-        { text:"Blutdruck vor einer Stunde war noch 130/85.", correct:false,
-          fb:"Das ist Situation/Observations (Verlauf jetzt), nicht Background (Vorgeschichte)." }
+        { correct: true, text: "Aufnahme wegen Kolonkarzinom, heute Vormittag Hemikolektomie. Vorerkrankungen: KHK und Diabetes Typ 2. Er nimmt keine Blutverdünner.", fb: "Aufnahmegrund, Eingriff, wichtige Vorerkrankungen, Medikamente. Nur das, was zur Lage passt." },
+        { text: "Vor einem Monat war er schon einmal hier, wegen einer Lungenentzündung.", fb: "Für die jetzige Lage nicht wichtig. Hintergrund heißt: was zu dem passt, was gerade passiert." },
+        { text: "Er macht sich große Sorgen wegen der Operation.", fb: "Das ist eine Beobachtung von jetzt, kein Hintergrund." },
+        { text: "Der Blutdruck war vor einer Stunde noch 130 zu 80.", fb: "Das ist ein aktueller Verlaufswert und gehört zu Situation oder Beobachtungen." }
       ],
       A: [
-        { text:"Die Vitalzeichen verschlechtern sich deutlich, der Bauch ist gespannt. Ich denke an eine beginnende Nachblutung mit drohender Kreislaufdekompensation.", correct:true,
-          fb:"Gut. Du nennst deine Arbeitshypothese mit begründendem Befund – und lässt der Ärztin Raum, sie zu bestätigen oder zu verwerfen." },
-        { text:"Weiß ich nicht, ist halt schwierig.", correct:false,
-          fb:"Keine Assessment-Aussage. Mut zur eigenen Einschätzung – auch wenn sie unsicher ist. Du bist am Bett." },
-        { text:"Wahrscheinlich nichts Wildes, er braucht nur Ruhe.", correct:false,
-          fb:"Das widerspricht den Vitalzeichen. Eigene Einschätzung bedeutet ehrliche Interpretation, nicht Beruhigung." },
-        { text:"Können Sie kommen?", correct:false,
-          fb:"Das ist Recommendation. In Assessment gehört deine Deutung der Befunde." }
+        { correct: true, text: "Die Werte werden schlechter, der Puls liegt über dem oberen Blutdruckwert, der Bauch ist gespannt. Ich habe Sorge, dass er nachblutet.", fb: "Du nennst deine Vermutung und begründest sie mit dem, was du gemessen hast. Die Ärztin kann sie bestätigen oder verwerfen." },
+        { text: "Ich weiß es nicht, das ist schwierig.", fb: "Du bist am Bett. Sag, was du vermutest, auch wenn du unsicher bist. ‚Ich mache mir Sorgen, er wird schlechter‘ ist schon eine Einschätzung." },
+        { text: "Wahrscheinlich ist es nichts Schlimmes, er braucht Ruhe.", fb: "Das passt nicht zu den Werten. Einschätzen heißt ehrlich deuten, nicht beruhigen." },
+        { text: "Können Sie bitte kommen?", fb: "Das ist die Bitte. Hier fehlt, wie du die Lage deutest." }
       ],
       R: [
-        { text:"Können Sie bitte kommen zur Einschätzung? Ich überwache die Vitalzeichen engmaschig und habe den Patienten informiert.", correct:true,
-          fb:"Klar. Konkrete Bitte plus, was du parallel tust – die Ärztin weiß, wo der Ball liegt." },
-        { text:"Bitte.", correct:false,
-          fb:"Zu unspezifisch. Sage, was du brauchst: Visite, Anordnung, Rückruf." },
-        { text:"Ich geb ihm einfach schon mal Morphin, dann telefonieren wir später.", correct:false,
-          fb:"Eigenmächtige Schmerzmitteldosierung ohne Anordnung – nicht im pflegerischen Kompetenzbereich." },
-        { text:"Was soll ich denn jetzt machen?", correct:false,
-          fb:"Die Ärztin ist nicht am Bett. Deine Einschätzung + deine Bitte ist Recommendation – nicht der Ball zurück." }
+        { correct: true, text: "Bitte kommen Sie jetzt und sehen Sie ihn sich an. Wir messen alle fünf Minuten und kontrollieren Verband und Drainage. Sollen wir schon etwas vorbereiten?", fb: "Eine klare Bitte mit Zeitangabe, dazu das, was ihr inzwischen tut." },
+        { text: "Bitte.", fb: "Wozu? Sag, was du brauchst: dass sie kommt, eine Anordnung, einen Rückruf." },
+        { text: "Ich gebe ihm schon einmal Morphin, wir telefonieren später.", fb: "Opioide gibst du nur auf ärztliche Anordnung. Außerdem kann Morphin den Blutdruck weiter senken." },
+        { text: "Was soll ich denn jetzt machen?", fb: "Die Ärztin sieht den Patienten nicht. Sag zuerst, was du für nötig hältst." }
+      ],
+      AP: [
+        { correct: true, text: "Ich habe Sorge, dass er nachblutet. Wir halten fest: Sie kommen jetzt. Wir bleiben bei ihm, messen alle fünf Minuten und richten alles für eine Blutentnahme.", fb: "Einschätzung, dann der Plan mit klarer Aufgabenverteilung: wer macht was bis wann." },
+        { text: "Sie machen das schon.", fb: "Kein Plan. Niemand weiß, wer jetzt was tut." },
+        { text: "Dann warte ich ab, ob es besser wird.", fb: "Abwarten ist hier kein Plan. Die Werte verschlechtern sich." },
+        { text: "Ich hätte gern, dass bald etwas passiert.", fb: "Zu ungenau. Vereinbart, wer was tut und wann." }
       ],
       RB: [
-        { text:"Zum Abschluss nochmal zur Sicherheit: Sie kommen gleich zur Einschätzung, ich überwache die Vitalzeichen weiter engmaschig, bei Verschlechterung rufe ich sofort wieder an. Passt das so?", correct:true,
-          fb:"Perfekt. Closed-Loop-Communication: Du fasst zusammen, fragst aktiv nach Bestätigung. So werden Missverständnisse direkt gefangen." },
-        { text:"Alles klar, tschüss.", correct:false,
-          fb:"Zu kurz, kein Read-back. Fehler werden hier nicht abgefangen." },
-        { text:"Sie wissen ja Bescheid.", correct:false,
-          fb:"Sie hat viel gehört, aber was genau? Read-back heißt: explizit die Kernpunkte wiederholen." },
-        { text:"Ich mache das dann so, wie ich es gelernt habe.", correct:false,
-          fb:"Vage und nicht überprüfbar. Beim Read-back gehen wir konkret durch, was vereinbart wurde." }
+        { correct: true, text: "Ich wiederhole: Sie kommen jetzt. Bis dahin messen wir alle fünf Minuten und richten die Blutentnahme. Wenn er schlechter wird, rufe ich sofort wieder an. Richtig so?", fb: "Du wiederholst, was vereinbart ist, und lässt es bestätigen. So fallen Missverständnisse sofort auf." },
+        { text: "Alles klar, tschüss.", fb: "Ohne Wiederholung merkt niemand, wenn etwas falsch angekommen ist." },
+        { text: "Sie wissen ja jetzt Bescheid.", fb: "Das ist eine Annahme. Wiederhole die Kernpunkte." },
+        { text: "Ich schreibe mir das auf.", fb: "Aufschreiben ist gut, ersetzt aber nicht das Wiederholen. Nur so kann die Ärztin einen Fehler bemerken." }
       ]
-    },
-    sample: {
-      I:  "Guten Abend, hier ist Anna Meier, Pflege Station 3B. Ich rufe wegen Herrn Müller, Zimmer 308.",
-      S:  "Seit einer Stunde fällt der Blutdruck, aktuell 95/55, Puls 110, Schmerzen 8 von 10, er ist unruhig.",
-      O:  "Aktuelle Vitalzeichen: RR 95/55, Puls 110, SpO₂ 96%, Temperatur 37,2°C, GCS 15. Er schwitzt stark, Bauch ist gespannt.",
-      B:  "72 Jahre, Aufnahme wegen Kolonkarzinom, heute Vormittag Hemikolektomie. Vorerkrankungen KHK und Diabetes Typ 2, keine Antikoagulation.",
-      A:  "Die Vitalzeichen verschlechtern sich deutlich, der Bauch ist gespannt. Ich denke an eine beginnende Nachblutung mit drohender Kreislaufdekompensation.",
-      R:  "Können Sie bitte kommen zur Einschätzung? Ich überwache die Vitalzeichen engmaschig und habe den Patienten informiert.",
-      RB: "Zum Abschluss zur Sicherheit: Sie kommen gleich zur Einschätzung, ich überwache die Vitalzeichen weiter engmaschig, bei Verschlechterung rufe ich sofort wieder an. Passt das so?"
     }
   },
-
   {
-    label: "Szenario 2 · Schichtwechsel",
-    title: "Übergabe an die Spätschicht",
-    context: "Ende der Frühschicht auf der unfallchirurgischen Station. Du übergibst Frau Schmitt, 79 Jahre, Zimmer 215. Sie ist seit drei Tagen bei euch, Schenkelhalsfraktur nach Sturz zu Hause, vor zwei Tagen operiert (Hüft-TEP). Heute Vormittag erster Mobilisationsversuch mit Physiotherapie – erfolgreich, kurzzeitig am Bettrand stehend. Schmerzen aktuell 3/10 unter Novalgin und Oxycodon.",
+    kicker: "Szenario 2 · Schichtwechsel",
+    topic: "Schichtwechsel",
+    title: "Übergabe an den Spätdienst",
+    context: "Ende des Frühdienstes auf der Unfallchirurgie. Du übergibst Frau Schmitt, 79 Jahre, Zimmer 215. Sie ist zu Hause gestürzt, Schenkelhalsfraktur, vor zwei Tagen hat sie eine Hüftprothese bekommen. Gestern saß sie zum ersten Mal an der Bettkante. Heute Vormittag ist sie mit der Physiotherapie kurz aufgestanden, dabei wurde ihr schwindelig. Schmerzen aktuell 3 von 10 unter Metamizol und Oxycodon.",
     answers: {
       I: [
-        { text:"Hi, also ich wollte dir noch Frau Schmitt aus Zimmer 215 kurz übergeben.", correct:true,
-          fb:"Angemessen kollegial und klar: Patient benannt, Zimmer dabei. Für eine Schichtübergabe reicht das." },
-        { text:"Hey, schönen Feierabend dir, ich bin raus.", correct:false,
-          fb:"Unterlässt die Identifikation komplett. Wer wird übergeben, was soll die Kollegin beachten?" },
-        { text:"Die hatte vor zwei Tagen eine TEP.", correct:false,
-          fb:"Direkt ins Background ohne Nennung, wer überhaupt gemeint ist." },
-        { text:"Kannst du bei ihr heute Nachmittag nochmal mobilisieren?", correct:false,
-          fb:"Das wäre Recommendation. Erst identifizieren, dann Auftrag." }
+        { correct: true, text: "Ich übergebe dir Frau Schmitt, 79 Jahre, Zimmer 215.", fb: "Im Team kennt ihr euch. Hier heißt der erste Schritt: die Patientin eindeutig benennen." },
+        { text: "So, ich bin dann weg. Schönen Dienst!", fb: "Es fehlt, wen du übergibst." },
+        { text: "Die hatte vor zwei Tagen eine Hüft-OP.", fb: "Wer ist ‚die‘? Erst Name und Zimmer, dann der Hintergrund." },
+        { text: "Kannst du bei ihr heute Nachmittag noch einmal mobilisieren?", fb: "Das ist schon der Auftrag. Erst sagen, um wen es geht." }
       ],
       S: [
-        { text:"Aktuell ist sie stabil, Schmerzen 3 von 10, heute Vormittag war sie mit Physio kurz am Bettrand stehend.", correct:true,
-          fb:"Gut. Aktueller Zustand plus das wichtigste Ereignis des heutigen Vormittags." },
-        { text:"Schenkelhalsfraktur, operiert vor zwei Tagen.", correct:false,
-          fb:"Das ist Background. In Situation: was ist jetzt, heute." },
-        { text:"Ich denke, die Mobilisation läuft eigentlich gut an.", correct:false,
-          fb:"Assessment-Ebene. Situation erst beobachtbar berichten." },
-        { text:"Ich glaube, alles ruhig.", correct:false,
-          fb:"Zu pauschal. Bei einer Übergabe zählen Messwerte und konkrete Ereignisse des Tages." }
+        { correct: true, text: "Sie ist stabil, Schmerzen 3 von 10. Heute Vormittag ist sie zum ersten Mal aufgestanden, dabei wurde ihr schwindelig.", fb: "Zustand jetzt und das wichtigste Ereignis der Schicht.", alt: { SBAR: { text: "Ich übergebe dir Frau Schmitt, Zimmer 215. Sie ist stabil, Schmerzen 3 von 10. Heute Vormittag ist sie zum ersten Mal aufgestanden, dabei wurde ihr schwindelig.", fb: "Bei SBAR nennst du die Patientin gleich in der Situation. Dann Zustand jetzt und das wichtigste Ereignis der Schicht." } } },
+        { text: "Schenkelhalsfraktur, vor zwei Tagen operiert.", fb: "Das ist Hintergrund. Hier zählt, was heute war." },
+        { text: "Ich finde, die Mobilisation läuft eigentlich gut an.", fb: "Das ist deine Einschätzung. Erst berichten, was war." },
+        { text: "Bei ihr ist alles ruhig.", fb: "Zu allgemein. Der Spätdienst muss wissen, dass ihr beim Aufstehen schwindelig wurde." }
       ],
       O: [
-        { text:"Vitalzeichen heute stabil: RR 130/80, Puls 75, keine erhöhten Entzündungszeichen. Heute Vormittag Mobilisation mit Physio kurz am Bettrand geklappt, Schmerzen dabei 3 von 10.", correct:true,
-          fb:"Zahlen plus das wichtigste Ereignis des heutigen Tages. Die Spätschicht weiß sofort, wo sie steht." },
-        { text:"Ganz normal heute.", correct:false,
-          fb:"Zu pauschal. Was waren die konkreten Werte und Beobachtungen?" },
-        { text:"Blutdruck gestern Abend war 125/75.", correct:false,
-          fb:"Das ist Vergangenheit. Observations in der Übergabe = heute, aktuell, messbar." },
-        { text:"Ich hab heute keine Vitalzeichen geschafft.", correct:false,
-          fb:"Dann muss das jetzt nachgeholt oder explizit übergeben werden, dass es fehlt – ehrlich benennen." }
+        { correct: true, text: "Blutdruck 130 zu 80, Puls 75, Temperatur 36,9. Beim Aufstehen fiel der Blutdruck auf 105 zu 65. Der Verband ist trocken.", fb: "Messwerte von heute, auch der Wert beim Aufstehen. Damit kann der Spätdienst vergleichen." },
+        { text: "Alles ganz normal heute.", fb: "Was heißt normal? Nenne die Werte." },
+        { text: "Der Blutdruck gestern Abend war 125 zu 75.", fb: "Gestern hilft nur als Vergleich. Gefragt sind die Werte von heute." },
+        { text: "Vitalzeichen habe ich heute nicht geschafft.", fb: "Dann sag genau das und bitte darum, sie nachzuholen. Besser: vor der Übergabe messen." }
       ],
       B: [
-        { text:"79 Jahre, Sturz zu Hause, Schenkelhalsfraktur, vor zwei Tagen Hüft-TEP rechts. Schmerzmanagement mit Novalgin und Oxycodon.", correct:true,
-          fb:"Knapp und strukturiert: Alter, Aufnahmegrund, OP, Schmerzregime." },
-        { text:"Sie wohnt alleine, die Tochter kommt abends regelmäßig.", correct:false,
-          fb:"Sozialanamnese – relevant, aber nicht Haupt-Hintergrund für diese Schicht." },
-        { text:"Sie war früher Schneiderin und erzählt gern davon.", correct:false,
-          fb:"Sympathisch, aber nicht pflegerisch relevant für die Übergabe." },
-        { text:"Blutdruck heute Morgen war 130/85.", correct:false,
-          fb:"Gehört zu Situation/Observations (aktuelle Werte), nicht zu Background." }
+        { correct: true, text: "Sturz zu Hause, Schenkelhalsfraktur rechts, vor zwei Tagen Hüftprothese. Sie bekommt Metamizol fest und Oxycodon bei Bedarf.", fb: "Aufnahmegrund, Eingriff, Schmerzmittel. Mehr braucht der Spätdienst an Vorgeschichte nicht." },
+        { text: "Sie wohnt allein, die Tochter kommt abends.", fb: "Wichtig für die Entlassung, aber nicht der Hintergrund für heute Nachmittag." },
+        { text: "Sie war früher Schneiderin und erzählt gern davon.", fb: "Schön für das Gespräch mit ihr, für die Übergabe nicht nötig." },
+        { text: "Der Blutdruck heute Morgen war 130 zu 80.", fb: "Das ist ein aktueller Wert und gehört zu Situation oder Beobachtungen." }
       ],
       A: [
-        { text:"Die Mobilisation läuft gut an. Sie ist motiviert, aber Kreislauf ist noch nicht voll belastbar – bitte bei der nächsten Mobilisation engmaschig den Blutdruck im Blick haben.", correct:true,
-          fb:"Perfekt. Eigene Einschätzung plus konkreter Risikohinweis. Die Kollegin weiß, worauf sie achten soll." },
-        { text:"Läuft alles, keine Sorge.", correct:false,
-          fb:"Zu beruhigend. Assessment heißt, auch Unsicherheiten und Risiken benennen." },
-        { text:"Keine Ahnung, musst du selbst sehen.", correct:false,
-          fb:"Du hast die Patientin heute Morgen gesehen. Deine Einschätzung ist Teil der Übergabe." },
-        { text:"Bitte messe sie heute Nachmittag nochmal.", correct:false,
-          fb:"Das ist Recommendation – erst deine Einschätzung, dann die Bitte." }
+        { correct: true, text: "Sie macht gut mit, aber ihr Kreislauf ist beim Aufstehen noch nicht stabil. Ich sehe ein erhöhtes Sturzrisiko.", fb: "Du sagst, was gut läuft, und benennst das Risiko." },
+        { text: "Läuft alles, keine Sorge.", fb: "Der Schwindel beim Aufstehen fehlt. Zur Einschätzung gehören auch die Risiken." },
+        { text: "Keine Ahnung, das musst du selbst sehen.", fb: "Du hast sie heute erlebt. Deine Einschätzung gehört in die Übergabe." },
+        { text: "Bitte miss heute Nachmittag noch einmal den Blutdruck.", fb: "Das ist ein Auftrag. Erst die Einschätzung." }
       ],
       R: [
-        { text:"Bitte heute Nachmittag nochmal mit Physio mobilisieren, Kreislauf vor und nach messen und dokumentieren. Schmerzbedarfsmedikation ist angesetzt.", correct:true,
-          fb:"Klar: Aufgabe, Überwachung, Hinweis auf verfügbare Medikation." },
-        { text:"Musst du halt gucken, was du schaffst.", correct:false,
-          fb:"Keine echte Recommendation – die Patientin hat konkreten Bedarf." },
-        { text:"Ach, das läuft schon.", correct:false,
-          fb:"Es bleibt unklar, was genau gemacht werden soll." },
-        { text:"Kannst du den Hausarzt anrufen?", correct:false,
-          fb:"Kein Hausarzt-Thema in dieser Situation. Recommendation muss zur aktuellen Situation passen." }
+        { correct: true, text: "Bitte setz sie am Nachmittag noch einmal an die Bettkante und lass sie nur aufstehen, wenn ihr nicht schwindelig wird. Vorher und nachher Blutdruck messen. Oxycodon kann sie bei Bedarf bekommen.", fb: "Ein konkreter Auftrag mit Bedingung und Kontrolle." },
+        { text: "Schau einfach, was du schaffst.", fb: "Kein Auftrag. Die Patientin braucht heute etwas Bestimmtes." },
+        { text: "Das läuft schon.", fb: "Es bleibt offen, was getan werden soll." },
+        { text: "Kannst du bitte den Hausarzt anrufen?", fb: "Passt nicht zur Lage. Der Vorschlag muss zu dem passen, was du berichtet hast." }
+      ],
+      AP: [
+        { correct: true, text: "Sie macht gut mit, der Kreislauf ist noch wackelig. Wir machen es so: Du setzt sie am Nachmittag an die Bettkante und misst vorher und nachher den Blutdruck. Wenn ihr wieder schwindelig wird, sagst du der Stationsärztin Bescheid.", fb: "Einschätzung, Plan und was passiert, wenn es nicht klappt." },
+        { text: "Du weißt ja, was zu tun ist.", fb: "Das ist eine Annahme, kein Plan." },
+        { text: "Mach, wie du denkst.", fb: "Dann geht deine Beobachtung vom Vormittag verloren." },
+        { text: "Am besten lassen wir sie heute liegen.", fb: "Nach einer Hüftoperation gehört frühe Mobilisation zur Behandlung. Liegen lassen erhöht das Risiko für Thrombose und Lungenentzündung." }
       ],
       RB: [
-        { text:"Hast du alles mitbekommen? Mobilisation am Nachmittag mit RR-Kontrolle davor und danach, Bedarfsmedikation ist angesetzt – fasst du das kurz zusammen?", correct:true,
-          fb:"Gut. Du nennst die Kernpunkte und bittest aktiv um Read-back. So ist sicher, dass die Spätschicht das Wichtige mitnimmt." },
-        { text:"Okay, dann mal einen schönen Dienst.", correct:false,
-          fb:"Nett, aber kein Read-back. Keine Absicherung, dass die Übergabe angekommen ist." },
-        { text:"Du weißt, wo du hinschauen musst.", correct:false,
-          fb:"Das setzt voraus, dass alles klar ist. Bei einer vollständigen Übergabe vergewissern wir uns." },
-        { text:"Ja, passt dann.", correct:false,
-          fb:"Passt was genau? Ohne konkrete Wiederholung werden Details oft vergessen." }
+        { correct: true,
+          text: "„Sagst du mir kurz, was du mitnimmst?“ (Kollegin: „Bettkante am Nachmittag, Blutdruck vorher und nachher, bei Schwindel Ärztin.“) „Genau.“",
+          dialog: [
+            ["Du", "Sagst du mir kurz, was du mitnimmst?"],
+            ["Kollegin", "Bettkante am Nachmittag, Blutdruck vorher und nachher, bei Schwindel Ärztin."],
+            ["Du", "Genau."]
+          ],
+          fb: "Hier wiederholt die Person, die die Information bekommt. Du bestätigst." },
+        { text: "Okay, schönen Dienst.", fb: "Freundlich, aber du weißt nicht, was angekommen ist." },
+        { text: "Du weißt, worauf du achten musst.", fb: "Das ist eine Annahme. Lass es dir sagen." },
+        { text: "Passt dann so.", fb: "Was genau passt? Ohne Wiederholung gehen Einzelheiten verloren." }
       ]
-    },
-    sample: {
-      I:  "Hi, also ich wollte dir noch Frau Schmitt aus Zimmer 215 kurz übergeben.",
-      S:  "Aktuell ist sie stabil, Schmerzen 3 von 10, heute Vormittag war sie mit Physio kurz am Bettrand stehend.",
-      O:  "Vitalzeichen heute stabil: RR 130/80, Puls 75, keine erhöhten Entzündungszeichen. Schmerzen dabei 3 von 10.",
-      B:  "79 Jahre, Sturz zu Hause, Schenkelhalsfraktur, vor zwei Tagen Hüft-TEP rechts. Schmerzmanagement mit Novalgin und Oxycodon.",
-      A:  "Die Mobilisation läuft gut an. Sie ist motiviert, aber Kreislauf ist noch nicht voll belastbar – bitte bei der nächsten Mobilisation engmaschig den Blutdruck im Blick haben.",
-      R:  "Bitte heute Nachmittag nochmal mit Physio mobilisieren, Kreislauf vor und nach messen und dokumentieren. Schmerzbedarfsmedikation ist angesetzt.",
-      RB: "Hast du alles? Mobilisation am Nachmittag mit RR-Kontrolle, Bedarfsmedikation ist angesetzt – fasst du das kurz zusammen?"
     }
   },
-
   {
-    label: "Szenario 3 · Akute Unruhe bei Demenz",
-    title: "Nachtanruf beim diensthabenden Arzt",
-    context: "Nachtdienst auf der geriatrischen Station, 02:15 Uhr. Herr Weber, 84 Jahre, Zimmer 112, bekannte mittelschwere Demenz. Er versucht seit 30 Minuten wiederholt aus dem Bett zu steigen, fixiert den Blick starr, reagiert nicht auf Ansprache, ist offenbar desorientiert. Zweimal Stolpern, einmal kurz zu Boden gegangen (unverletzt). Vitalzeichen unauffällig. Sitzwache nicht verfügbar.",
+    kicker: "Szenario 3 · Plötzliche Unruhe in der Nacht",
+    topic: "Plötzliche Unruhe in der Nacht",
+    title: "Anruf beim diensthabenden Arzt",
+    context: "Nachtdienst in der Geriatrie, 2:15 Uhr. Herr Weber, 84 Jahre, Zimmer 112, hat eine mittelschwere Demenz und ist seit Montag wegen Flüssigkeitsmangel hier. Am Abend war er ruhig und ansprechbar. Seit einer halben Stunde steigt er immer wieder aus dem Bett, wirkt abwesend und reagiert kaum, wenn du ihn ansprichst. Er ist einmal gestürzt, sichtbar verletzt ist er nicht. Ruhig ansprechen, Licht anmachen und bei ihm bleiben haben nicht geholfen. Du rufst den Diensthabenden an.",
     answers: {
       I: [
-        { text:"Guten Morgen, Pflege Station Geriatrie, Julia Becker. Ich rufe wegen Herrn Weber, Zimmer 112.", correct:true,
-          fb:"Ordentlich: Grußformel auch nachts, Rolle, Station, Patient. Für einen Nachtanruf ist Klarheit doppelt wichtig." },
-        { text:"Entschuldigung für den Anruf jetzt, ich weiß, es ist schon spät.", correct:false,
-          fb:"Freundlich, aber die Identifikation fehlt komplett." },
-        { text:"Der Weber aus 112 macht Quatsch.", correct:false,
-          fb:"Wertend und ohne Identifikation. Demenz-bedingte Unruhe ist kein Quatsch." },
-        { text:"Ist da der Dienstarzt?", correct:false,
-          fb:"Nur eine Rückfrage. Kein Einstieg ins Thema." }
+        { correct: true, text: "Hier ist Julia Becker, Pflegefachfrau im Nachtdienst, Station Geriatrie. Ich rufe wegen Herrn Weber an, 84 Jahre, Zimmer 112.", fb: "Name, Funktion, Station, Patient. Nachts ist das besonders wichtig, weil der Arzt mehrere Stationen betreut." },
+        { text: "Entschuldigen Sie die Störung, ich weiß, es ist spät.", fb: "Freundlich, aber es fehlt, wer du bist und um wen es geht." },
+        { text: "Der Weber aus 112 dreht wieder durch.", fb: "Abwertend und ohne Vorstellung. Unruhe ist ein Symptom." },
+        { text: "Spreche ich mit dem Dienstarzt?", fb: "Eine Rückfrage, aber noch kein Einstieg." }
       ],
       S: [
-        { text:"Seit etwa 30 Minuten steigt er wiederholt aus dem Bett, reagiert nicht auf Ansprache, ist einmal gestolpert und kurz zu Boden gegangen – unverletzt.", correct:true,
-          fb:"Gut. Zeitangabe, beobachtetes Verhalten, Eigengefährdung konkret benannt." },
-        { text:"Er ist heute ganz anders als sonst.", correct:false,
-          fb:"Zu vage. Was genau ist anders?" },
-        { text:"Ich glaube, er will nach Hause.", correct:false,
-          fb:"Deine Interpretation (Assessment) – nicht die beobachtbare Situation." },
-        { text:"Bekannte Demenz, aktuell unruhig.", correct:false,
-          fb:"Das ist Background plus ein Wort. Zu knapp." }
+        { correct: true, text: "Seit einer halben Stunde steigt er immer wieder aus dem Bett und reagiert kaum auf Ansprache. Er ist einmal gestürzt, ich sehe keine Verletzung.", fb: "Zeit, Verhalten, Sturz. Die Gefährdung wird deutlich.", alt: { SBAR: { text: "Hier ist Julia Becker, Pflegefachfrau im Nachtdienst, Geriatrie. Es geht um Herrn Weber, Zimmer 112. Seit einer halben Stunde steigt er immer wieder aus dem Bett und reagiert kaum auf Ansprache. Er ist einmal gestürzt, ich sehe keine Verletzung.", fb: "Bei SBAR gehört die Vorstellung mit in die Situation. Dann Zeit, Verhalten, Sturz." } } },
+        { text: "Er ist heute ganz anders als sonst.", fb: "Was genau ist anders? Beschreibe, was du siehst." },
+        { text: "Ich glaube, er will nach Hause.", fb: "Das ist eine Deutung. Erst beschreiben, was passiert." },
+        { text: "Bekannte Demenz, jetzt unruhig.", fb: "Zu knapp. Sturz und fehlende Ansprechbarkeit fehlen." }
       ],
       O: [
-        { text:"Vitalzeichen stabil: RR 145/85, Puls 92, Temperatur 36,8°C, SpO₂ 97%. Pupillen isokor, keine auffällige Neurologie. Blutzucker nicht gemessen.", correct:true,
-          fb:"Vollständige Vitalzeichen plus neurologischer Basis-Check. Wichtig: Der Blutzucker muss im nächsten Schritt zwingend nachgeholt werden – Hypoglykämie ist eine der häufigsten behandelbaren Ursachen für akute Verwirrtheit und darf nicht unerkannt bleiben." },
-        { text:"Dafür hatte ich in der Nacht keine Zeit.", correct:false,
-          fb:"Bei akuter Unruhe mit Eigengefährdung sind Vitalzeichen Pflicht – oder explizit benennen, was fehlt." },
-        { text:"Er ist ja aggressiv, das reicht doch als Info.", correct:false,
-          fb:"Aggressiv ist ein wertendes Urteil, keine Beobachtung. Vitalzeichen sind unabhängig davon wichtig." },
-        { text:"Ich denke, der Zuckerspiegel ist das Problem.", correct:false,
-          fb:"Das wäre Assessment. Bei Observations geht es um gemessene Werte, nicht um Hypothesen." }
+        { correct: true, text: "Blutdruck 145 zu 85, Puls 92, Temperatur 36,8, Sättigung 97 Prozent. Die Pupillen sind gleich groß. Den Blutzucker habe ich noch nicht gemessen, das mache ich jetzt gleich.", fb: "Vollständige Werte, und du sagst offen, was noch fehlt. Unterzuckerung kann akute Verwirrtheit auslösen und lässt sich schnell beheben." },
+        { text: "Zum Messen hatte ich keine Zeit.", fb: "Bei akuter Verwirrtheit gehören die Vitalzeichen dazu. Wenn etwas fehlt, sag genau was." },
+        { text: "Er ist aggressiv, das reicht doch als Information.", fb: "‚Aggressiv‘ ist eine Wertung. Beschreibe das Verhalten und nenne die Werte." },
+        { text: "Ich denke, es liegt am Zucker.", fb: "Das ist eine Vermutung. Hier sind gemessene Werte gefragt." }
       ],
       B: [
-        { text:"84 Jahre, seit 2019 bekannte mittelschwere Demenz, aktuell hier seit Montag wegen Exsikkose. Keine bekannten Hinweise auf ein akutes Delir-auslösendes Ereignis.", correct:true,
-          fb:"Vollständig: Alter, Vorerkrankung, Aufnahmegrund, Ausschluss akute Verschlechterung." },
-        { text:"Er hat früher als Lehrer gearbeitet.", correct:false,
-          fb:"Biografisch interessant, aber nicht pflegerisch-medizinisch relevant." },
-        { text:"Seine Tochter ist in zwei Stunden hier.", correct:false,
-          fb:"Nicht primär relevant für die akute medizinische Entscheidung." },
-        { text:"Er war heute Nachmittag gar nicht so.", correct:false,
-          fb:"Zu unpräzise und erzählerisch." }
+        { correct: true, text: "Mittelschwere Demenz, seit Montag hier wegen Flüssigkeitsmangel, er bekommt Infusionen. Am Abend war er ruhig und ansprechbar.", fb: "Vorerkrankung, Aufnahmegrund und der Zustand vorher. So wird klar, dass die Veränderung neu ist." },
+        { text: "Er war früher Lehrer.", fb: "Für die Biografiearbeit wertvoll, für diese Entscheidung nicht." },
+        { text: "Seine Tochter kommt morgen früh.", fb: "Jetzt nicht entscheidend." },
+        { text: "Er hat halt Demenz, da ist das normal.", fb: "Eine plötzliche Veränderung ist bei Demenz nicht normal. Sie muss abgeklärt werden." }
       ],
       A: [
-        { text:"Ich habe Validation und Reorientierung versucht, ohne Erfolg. Ich sehe eine klare Eigengefährdung und denke an nächtliches Delir oder akute Unruhe bei Demenz – eine Anordnung zur Beruhigung wäre aus meiner Sicht sinnvoll.", correct:true,
-          fb:"Sehr gut. Deine bisherigen Maßnahmen, deine Deutung, und klare Benennung der Gefährdung." },
-        { text:"Keine Ahnung, was los ist.", correct:false,
-          fb:"Du hast gute Beobachtungen – mach daraus eine Einschätzung, auch wenn sie unsicher ist." },
-        { text:"Wahrscheinlich nichts Schlimmes, ich passe schon auf.", correct:false,
-          fb:"Widerspricht der beobachteten Eigengefährdung." },
-        { text:"Können Sie was verordnen?", correct:false,
-          fb:"Das ist Recommendation. In Assessment: deine Deutung, was los ist." }
+        { correct: true, text: "Die Veränderung kam plötzlich, und er kann sich nicht auf mich einstellen. Ich vermute ein Delir. Dazu der Sturz: Er ist im Moment gefährdet.", fb: "Plötzlicher Beginn und gestörte Aufmerksamkeit sprechen für ein Delir. Du nennst deine Vermutung und die Gefahr." },
+        { text: "Ich weiß nicht, was los ist.", fb: "Du hast gute Beobachtungen. Mach daraus eine Einschätzung, auch wenn sie unsicher ist." },
+        { text: "Wahrscheinlich nichts Schlimmes, ich passe auf.", fb: "Das passt nicht zum Sturz und zur plötzlichen Veränderung." },
+        { text: "Können Sie ihm etwas verordnen?", fb: "Das ist eine Bitte. Hier fehlt deine Deutung." }
       ],
       R: [
-        { text:"Könnten Sie mit mir überlegen, ob eine Bedarfsmedikation nötig ist – und wenn ja welche? Bei Demenz sind nicht-medikamentöse Maßnahmen laut Leitlinie vorrangig. Ich bleibe am Bett, überwache weiter und hole den Blutzucker nach.", correct:true,
-          fb:"Sehr gut. Du öffnest die Entscheidung gemeinsam, verweist auf die S3-Leitlinie Demenz (Benzodiazepine erhöhen Sturzgefahr, Antipsychotika sind wegen erhöhter Mortalität nicht empfohlen) und nennst die offenen Maßnahmen – inklusive BZ-Nachmessung." },
-        { text:"Bitte kommen Sie sofort.", correct:false,
-          fb:"Ohne Begründung, ob das wirklich sofort nötig ist. Bei stabilen Vitalzeichen reicht meist eine Anordnung per Telefon plus Einschätzung, ob eine Visite später nötig ist." },
-        { text:"Ich fixiere ihn jetzt einfach, okay?", correct:false,
-          fb:"Fixierung ist freiheitsentziehende Maßnahme (§ 1831 BGB) – braucht richterliche Genehmigung oder Einwilligung der Betreuung plus ärztliche Anordnung. Keine pflegerische Alleinentscheidung." },
-        { text:"Vielleicht rufe ich doch lieber später nochmal an.", correct:false,
-          fb:"Bei akuter Eigengefährdung ist warten keine Option. Entscheidungen gehören jetzt gefällt." }
+        { correct: true, text: "Bitte kommen Sie und untersuchen Sie ihn, auch wegen des Sturzes. Ich messe jetzt den Blutzucker, stelle das Bett ganz nach unten und bleibe bei ihm.", fb: "Klare Bitte mit Begründung, dazu das, was du inzwischen tust. Ein Delir hat oft eine behandelbare Ursache, deshalb muss er untersucht werden." },
+        { text: "Können Sie ihm am Telefon etwas zur Beruhigung anordnen? Dann müssen Sie nicht extra kommen.", fb: "Nach einem Sturz und bei Verdacht auf ein Delir muss er untersucht werden. Beruhigungsmittel können die Ursache verdecken. Maßnahmen ohne Medikamente haben Vorrang." },
+        { text: "Ich binde ihn jetzt fest, in Ordnung?", fb: "Fixieren ist eine freiheitsentziehende Maßnahme (§ 1831 BGB). In der Klinik braucht sie eine ärztliche Anordnung. Kann er nicht selbst einwilligen, entscheidet die Betreuerin oder der Bevollmächtigte. Soll sie länger oder regelmäßig erfolgen, muss zusätzlich das Betreuungsgericht zustimmen. Sie ist das letzte Mittel und keine Entscheidung, die du allein triffst." },
+        { text: "Ich rufe vielleicht später noch einmal an.", fb: "Er ist jetzt gefährdet. Warten ist keine Option." }
+      ],
+      AP: [
+        { correct: true, text: "Ich vermute ein Delir, die Ursache ist offen. Wir vereinbaren: Sie kommen und untersuchen ihn. Ich messe jetzt den Blutzucker und bleibe bis dahin bei ihm.", fb: "Einschätzung und Plan mit klarer Aufgabenverteilung." },
+        { text: "Dann beobachte ich mal weiter.", fb: "Wer macht was? Und was passiert, wenn es schlimmer wird?" },
+        { text: "Sie entscheiden, ich mache dann irgendwas.", fb: "Kein Plan. Sag, was du übernimmst." },
+        { text: "Wir geben ihm etwas zum Schlafen und sehen morgen weiter.", fb: "Damit bleibt die Ursache ungeklärt, und Schlafmittel erhöhen das Sturzrisiko." }
       ],
       RB: [
-        { text:"Damit wir sicher sind: Sie ordnen Bedarfsmedikation an, ich überwache engmaschig, Sturzprophylaxe ist aktiviert, bei Verschlechterung rufe ich sofort wieder an. Passt das?", correct:true,
-          fb:"Perfekt. Konkrete Zusammenfassung inklusive dessen, was du parallel tust." },
-        { text:"Dann mache ich das so.", correct:false,
-          fb:"Zu unspezifisch. Was genau? Read-back bedeutet die Kernpunkte explizit wiederholen." },
-        { text:"Okay, gute Nacht.", correct:false,
-          fb:"Kein Read-back. In der Nacht bei Eigengefährdung besonders wichtig, weil der Arzt nicht da ist." },
-        { text:"Ja, schreib ich auf.", correct:false,
-          fb:"Aufschreiben ist nicht Read-back. Zurückspiegeln, damit der Arzt Fehler fangen kann." }
+        { correct: true, text: "Ich wiederhole: Sie kommen und untersuchen ihn. Bis dahin messe ich den Blutzucker und bleibe bei Herrn Weber. Richtig so?", fb: "Du wiederholst die Absprache und lässt sie bestätigen." },
+        { text: "Dann mache ich das so.", fb: "Was genau? Wiederhole die Punkte." },
+        { text: "Okay, gute Nacht.", fb: "Ohne Wiederholung bleibt offen, ob ihr dasselbe verstanden habt." },
+        { text: "Ja, schreibe ich auf.", fb: "Aufschreiben ersetzt das Wiederholen nicht. Nur so kann der Arzt einen Fehler bemerken." }
       ]
-    },
-    sample: {
-      I:  "Guten Morgen, Pflege Station Geriatrie, Julia Becker. Ich rufe wegen Herrn Weber, Zimmer 112.",
-      S:  "Seit etwa 30 Minuten steigt er wiederholt aus dem Bett, reagiert nicht auf Ansprache, ist einmal gestolpert und kurz zu Boden gegangen – unverletzt.",
-      O:  "Vitalzeichen stabil: RR 145/85, Puls 92, Temperatur 36,8°C, SpO₂ 97%. Pupillen isokor. Blutzucker nicht gemessen.",
-      B:  "84 Jahre, seit 2019 bekannte mittelschwere Demenz, aktuell hier seit Montag wegen Exsikkose. Keine Hinweise auf ein akutes Delir-auslösendes Ereignis.",
-      A:  "Ich habe Validation und Reorientierung versucht, ohne Erfolg. Ich sehe eine klare Eigengefährdung und denke an nächtliches Delir – eine Anordnung zur Beruhigung wäre sinnvoll.",
-      R:  "Könnten Sie mit mir überlegen, ob eine Bedarfsmedikation nötig ist – und wenn ja welche? Bei Demenz sind nicht-medikamentöse Maßnahmen laut Leitlinie vorrangig. Ich bleibe am Bett, überwache weiter und hole den Blutzucker nach.",
-      RB: "Damit wir sicher sind: Sie ordnen Bedarfsmedikation an, ich überwache, ich rufe wieder an, wenn es nicht besser wird. Passt das?"
     }
   }
 ];
 
-/* ===== State ===== */
-let mode = "ISBAR";
-let current = 0;
-let flatQuestions = [];
-let selections = [];
-let shownExplanations = [];
+/* ===== Symbole (statisch) ===== */
+const ICONS = {
+  check: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>',
+  x: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>',
+  checkCircle: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>',
+  xCircle: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/></svg>',
+  clock: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>',
+  left: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>',
+  right: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>',
+  redo: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>'
+};
 
-/* ===== Elements ===== */
-const introBox = document.getElementById("introBox");
-const trainerApp = document.getElementById("trainerApp");
-const progressText = document.getElementById("progressText");
-const progressBar = document.getElementById("progressBar");
-const scenarioLabel = document.getElementById("scenarioLabel");
-const scenarioTitle = document.getElementById("scenarioTitle");
-const scenarioContext = document.getElementById("scenarioContext");
-const stepLetter = document.getElementById("stepLetter");
-const stepName = document.getElementById("stepName");
-const frageText = document.getElementById("frageText");
-const formEl = document.getElementById("formAntworten");
-const cardEl = document.getElementById("frageCard");
-const explainBox = document.getElementById("explainBox");
-const explainTag = document.getElementById("explainTag");
-const explainText = document.getElementById("explainText");
-const sampleWrap = document.getElementById("sampleWrap");
-const btnBack = document.getElementById("btnZurueck");
-const btnNext = document.getElementById("btnWeiter");
-const btnFinish = document.getElementById("btnAuswerten");
-const resultEl = document.getElementById("ergebnisBox");
+/* ===== Hilfsfunktionen ===== */
+const $ = id => document.getElementById(id);
 
-/* ===== Mode selection ===== */
-document.querySelectorAll(".mode-card").forEach(card => {
-  card.addEventListener("click", () => {
-    mode = card.dataset.mode;
-    buildQuestions();
-    introBox.style.display = "none";
-    trainerApp.style.display = "block";
-    render();
-  });
-});
-
-function buildQuestions() {
-  const stepKeys = MODES[mode];
-  flatQuestions = [];
-  scenarios.forEach((scenario, si) => {
-    stepKeys.forEach((key, stepI) => {
-      const opts = scenario.answers[key];
-      flatQuestions.push({
-        scenarioIndex: si,
-        stepKey: key,
-        stepIndex: stepI,
-        totalStepsInScenario: stepKeys.length,
-        shuffled: opts.map((a, i) => ({ ...a, origIndex: i }))
-          .sort(() => Math.random() - 0.5)
-      });
-    });
-  });
-  selections = new Array(flatQuestions.length).fill(null);
-  shownExplanations = new Array(flatQuestions.length).fill(false);
-  current = 0;
-  progressBar.max = flatQuestions.length;
+function el(tag, cls, text) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+  return n;
 }
-
-/* ===== Render ===== */
-function render() {
-  const q = flatQuestions[current];
-  const sc = scenarios[q.scenarioIndex];
-  const st = STEP_DEFS[q.stepKey];
-
-  progressText.textContent = `${mode} · Szenario ${q.scenarioIndex + 1} · Schritt ${q.stepIndex + 1} von ${q.totalStepsInScenario}`;
-  progressBar.value = current + 1;
-
-  scenarioLabel.textContent = sc.label;
-  scenarioTitle.textContent = sc.title;
-  scenarioContext.textContent = sc.context;
-
-  stepLetter.textContent = st.letter;
-  stepName.textContent = st.name;
-
-  frageText.textContent = st.q;
-
-  formEl.innerHTML = "";
-  cardEl.classList.remove("unbeantwortet");
-
-  q.shuffled.forEach((opt, i) => {
-    const id = `opt_${current}_${i}`;
-    const label = document.createElement("label");
-    label.className = "option";
-    label.htmlFor = id;
-
-    const input = document.createElement("input");
-    input.type = "radio";
-    input.name = `frage_${current}`;
-    input.id = id;
-    input.value = i;
-    if (selections[current] === i) input.checked = true;
-
-    const text = document.createElement("div");
-    text.textContent = opt.text;
-    label.appendChild(input);
-    label.appendChild(text);
-    formEl.appendChild(label);
-  });
-
-  const isLast = current === flatQuestions.length - 1;
-  btnBack.style.display = current === 0 ? "none" : "inline-block";
-  btnNext.style.display = isLast ? "none" : "inline-block";
-  btnFinish.style.display = isLast ? "inline-block" : "none";
-
-  const explained = shownExplanations[current];
-  btnNext.textContent = explained ? "Nächster Schritt →" : "Antwort prüfen";
-  btnFinish.textContent = explained ? "Auswerten" : "Antwort prüfen";
-
-  if (explained && selections[current] !== null) {
-    showExplanation(q, q.shuffled[selections[current]]);
-    lockOptions(true);
-  } else {
-    explainBox.style.display = "none";
-    lockOptions(false);
+function icon(name) {
+  const t = document.createElement("template");
+  t.innerHTML = ICONS[name];
+  return t.content.firstChild;
+}
+function setButton(btn, label, iconName, iconAfter) {
+  btn.textContent = "";
+  if (iconName && !iconAfter) btn.appendChild(icon(iconName));
+  btn.appendChild(document.createTextNode(label));
+  if (iconName && iconAfter) btn.appendChild(icon(iconName));
+}
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
   }
-
-  sampleWrap.innerHTML = "";
-  const lastStepOfScenario = q.stepIndex === q.totalStepsInScenario - 1 && explained;
-  if (lastStepOfScenario) renderSample(sc);
-
-  const first = formEl.querySelector('input[type="radio"]');
-  if (first) first.focus();
+  return a;
 }
-
-function lockOptions(locked) {
-  formEl.querySelectorAll('input[type="radio"]').forEach(i => i.disabled = locked);
+function reducedMotion() {
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
-
-function currentSelectedIndex() {
-  const checked = formEl.querySelector('input[type="radio"]:checked');
-  if (!checked) return null;
-  return parseInt(checked.value, 10);
+function isNarrow() {
+  return window.matchMedia("(max-width: 640px)").matches;
 }
-
-function showExplanation(q, opt) {
-  explainTag.className = "tag " + (opt.correct ? "ok" : "bad");
-  explainTag.textContent = opt.correct ? "Richtig" : "Nicht ideal";
-
-  explainText.innerHTML = "";
-  const p = document.createElement("p");
-  p.style.margin = "0";
-  p.textContent = opt.fb;
-  explainText.appendChild(p);
-
-  if (!opt.correct) {
-    const best = q.shuffled.find(o => o.correct);
-    const p2 = document.createElement("p");
-    p2.style.margin = "10px 0 0 0";
-    p2.innerHTML = "<strong>Besser so:</strong> " + best.text;
-    explainText.appendChild(p2);
-  }
-  explainBox.style.display = "block";
-}
-
-function renderSample(scenario) {
-  const stepKeys = MODES[mode];
-  const box = document.createElement("div");
-  box.className = "sample-box";
-  box.innerHTML = `<h3>So klingt die vollständige ${mode}-Übergabe</h3>`;
-  stepKeys.forEach(key => {
-    const letter = STEP_DEFS[key].letter;
-    const text = scenario.sample[key];
-    const row = document.createElement("div");
-    row.className = "sample-line";
-    row.innerHTML = `<div class="l">${letter}</div><div class="t">${text}</div>`;
+/* Sprechtext einer Option: normaler Satz oder kleiner Dialog */
+function utterance(opt) {
+  if (!opt.dialog) return el("span", null, opt.text);
+  const box = el("span", "dialog");
+  opt.dialog.forEach(([who, line]) => {
+    const row = el("span");
+    row.appendChild(el("span", "who", who + ":"));
+    row.appendChild(document.createTextNode(line));
     box.appendChild(row);
   });
-  sampleWrap.appendChild(box);
+  return box;
+}
+function stepTiles(list, keys, marks, currentIdx) {
+  list.textContent = "";
+  keys.forEach((key, i) => {
+    const st = STEPS[key];
+    const li = el("li", "sb");
+    li.appendChild(document.createTextNode(st.l));
+    const mark = el("span", "sb-mark");
+    let state = "offen";
+    if (marks[i] === true) { li.classList.add("is-ok"); mark.appendChild(icon("check")); state = "passt"; }
+    else if (marks[i] === false) { li.classList.add("is-bad"); mark.appendChild(icon("x")); state = "passt nicht"; }
+    if (i === currentIdx) { li.classList.add("is-current"); if (marks[i] == null) state = "aktueller Schritt"; }
+    li.appendChild(mark);
+    li.setAttribute("aria-label", `${st.l}, ${st.name}: ${state}`);
+    list.appendChild(li);
+  });
 }
 
-/* ===== Navigation ===== */
-btnNext.addEventListener("click", () => {
-  const sel = currentSelectedIndex();
-  if (sel === null && selections[current] === null) {
-    cardEl.classList.add("unbeantwortet");
-    return;
-  }
-  if (sel !== null) selections[current] = sel;
+/* ===== Zustand ===== */
+const state = {
+  schema: null,          // Eintrag aus SCHEMAS
+  results: {},           // Szenario-Index -> Array mit true/false je Schritt
+  run: [],               // Szenario-Indizes dieses Durchgangs
+  pos: 0,                // Position im Durchgang
+  steps: [],             // {key, opts, sel, checked}
+  idx: 0,                // aktueller Schritt
+  caseOpen: true,
+  caseTouched: false
+};
 
-  if (!shownExplanations[current]) {
-    shownExplanations[current] = true;
-    render();
-    return;
-  }
-  current++;
-  render();
-});
+const VIEWS = ["start", "pick", "quiz", "sample", "result"];
+let currentView = "start";
 
-btnBack.addEventListener("click", () => {
-  const sel = currentSelectedIndex();
-  if (sel !== null && !shownExplanations[current]) selections[current] = sel;
-  if (current > 0) current--;
-  render();
-});
+function show(view, focusId) {
+  currentView = view;
+  VIEWS.forEach(v => { $("view-" + v).hidden = v !== view; });
+  window.scrollTo({ top: 0, behavior: "auto" });
+  if (focusId) $(focusId).focus({ preventScroll: true });
+}
 
-btnFinish.addEventListener("click", () => {
-  const sel = currentSelectedIndex();
-  if (sel === null && selections[current] === null) {
-    cardEl.classList.add("unbeantwortet");
-    return;
-  }
-  if (sel !== null) selections[current] = sel;
-
-  if (!shownExplanations[current]) {
-    shownExplanations[current] = true;
-    render();
-    return;
-  }
-  showResult();
-});
-
-/* ===== Result ===== */
-function showResult() {
-  let correct = 0;
-  flatQuestions.forEach((q, i) => {
-    if (selections[i] !== null && q.shuffled[selections[i]].correct) correct++;
+/* ===== 1. Start ===== */
+function renderStart() {
+  const list = $("schema-list");
+  list.textContent = "";
+  SCHEMAS.forEach(sc => {
+    const b = el("button", "pick");
+    b.type = "button";
+    b.dataset.schema = sc.id;
+    const row = el("span", "pick-row");
+    row.appendChild(el("span", "pick-name", sc.id));
+    row.appendChild(el("span", "pick-meta", sc.keys.length + " Schritte"));
+    b.appendChild(row);
+    const letters = el("span", "letters");
+    letters.setAttribute("aria-label", sc.keys.map(k => `${STEPS[k].l} ${STEPS[k].name}`).join(", "));
+    sc.keys.forEach(k => {
+      const t = el("span", "lt", STEPS[k].l);
+      t.setAttribute("aria-hidden", "true");
+      t.title = STEPS[k].name;
+      letters.appendChild(t);
+    });
+    b.appendChild(letters);
+    b.appendChild(el("span", "pick-desc", sc.desc));
+    b.addEventListener("click", () => chooseSchema(sc));
+    list.appendChild(b);
   });
-  const total = flatQuestions.length;
-  const perc = Math.round(correct / total * 100);
+}
 
-  let headline, level, tipp;
-  if (perc >= 80) {
-    headline = "Stark!"; level = "Deine Übergabe sitzt.";
-    tipp = `Deine ${mode}-Struktur stimmt. Im Alltag noch: kurze Pausen zwischen den Buchstaben, damit die Gegenseite aufnehmen kann.`;
-  } else if (perc >= 55) {
-    headline = "Gut!"; level = "Solide Basis – die Struktur wird klarer.";
-    tipp = "Du triffst meistens richtig. Achte darauf, dass Situation, Background und Assessment sauber getrennt bleiben.";
-  } else {
-    headline = "Weiter üben!";
-    level = `${mode} will geübt sein – das geht allen so.`;
-    tipp = "Eine Faustregel: Bevor du sprichst, innerlich die Buchstaben durchgehen und für jeden zwei Sätze parat haben.";
-  }
+function chooseSchema(sc) {
+  state.schema = sc;
+  state.results = {};
+  state.run = [];
+  renderPick();
+  show("pick", "pick-title");
+}
 
-  const stepKeys = MODES[mode];
-  const stepsPerScenario = stepKeys.length;
-  let scenarioReviews = "";
-  scenarios.forEach((sc, si) => {
-    let sCorrect = 0;
-    for (let k = 0; k < stepsPerScenario; k++) {
-      const i = si * stepsPerScenario + k;
-      if (selections[i] !== null && flatQuestions[i].shuffled[selections[i]].correct) sCorrect++;
+/* ===== 2. Szenario-Auswahl ===== */
+function renderPick() {
+  const sc = state.schema;
+  $("pick-kicker").textContent = `${sc.id} · ${sc.keys.map(k => STEPS[k].l).join(" · ")}`;
+  const list = $("scenario-list");
+  list.textContent = "";
+  SCENARIOS.forEach((s, i) => {
+    const b = el("button", "pick");
+    b.type = "button";
+    b.dataset.scenario = String(i);
+    const res = state.results[i];
+    b.appendChild(el("span", "kicker", `Szenario ${i + 1}`));
+    b.appendChild(el("span", "pick-name", s.topic));
+    b.appendChild(el("span", "pick-line", s.title));
+    const foot = el("span", "pick-foot");
+    foot.appendChild(icon("clock"));
+    foot.appendChild(document.createTextNode("ca. 3 Minuten"));
+    if (res) {
+      b.classList.add("is-done");
+      const tag = el("span", "done-tag");
+      tag.appendChild(icon("check"));
+      tag.appendChild(document.createTextNode(`Erledigt · ${res.filter(Boolean).length} von ${res.length} passend`));
+      foot.appendChild(tag);
     }
-    scenarioReviews += `<div class="review-scenario">
-      <strong>${sc.label}</strong>
-      <div class="small muted" style="margin:6px 0 10px;">${sCorrect} von ${stepsPerScenario} Schritten richtig</div>
-    </div>`;
+    b.appendChild(foot);
+    b.addEventListener("click", () => startRun([i]));
+    list.appendChild(b);
+  });
+  setButton($("pick-back"), "Anderes Schema", "left");
+  $("pick-result").hidden = Object.keys(state.results).length === 0;
+}
+
+$("pick-back").addEventListener("click", () => { state.schema = null; state.results = {}; show("start", "start-title"); });
+$("pick-all").addEventListener("click", () => startRun([0, 1, 2]));
+$("pick-result").addEventListener("click", () => {
+  renderResult(Object.keys(state.results).map(Number).sort());
+  show("result", "r-title");
+});
+
+/* ===== 3. Fragen ===== */
+function startRun(list) {
+  state.run = list.slice();
+  state.pos = 0;
+  startScenario();
+}
+
+function startScenario() {
+  const si = state.run[state.pos];
+  const s = SCENARIOS[si];
+  state.steps = state.schema.keys.map(key => ({
+    key,
+    opts: shuffle(optsFor(s, key)),
+    sel: null,
+    checked: false
+  }));
+  state.idx = 0;
+  state.caseTouched = false;
+  state.caseOpen = true;
+  renderQuiz();
+  show("quiz", "q-text");
+}
+
+function renderQuiz() {
+  const si = state.run[state.pos];
+  const s = SCENARIOS[si];
+  const step = state.steps[state.idx];
+  const st = STEPS[step.key];
+  const n = state.steps.length;
+
+  // Fortschritt
+  const prog = $("q-progress");
+  prog.textContent = "";
+  const scenText = state.run.length > 1 ? `Szenario ${state.pos + 1} von ${state.run.length}` : `Szenario ${si + 1}`;
+  prog.appendChild(document.createTextNode(`${state.schema.id} · ${scenText} · `));
+  prog.appendChild(el("strong", null, `Schritt ${state.idx + 1} von ${n}`));
+  const doneSteps = state.pos * n + state.idx + (step.checked ? 1 : 0);
+  const pct = Math.round(doneSteps / (state.run.length * n) * 100);
+  $("q-bar-fill").style.width = pct + "%";
+  $("q-bar").setAttribute("aria-valuenow", String(pct));
+
+  // Fall
+  $("q-case-kicker").textContent = s.kicker;
+  $("q-case-title").textContent = s.title;
+  $("q-case-text").textContent = s.context;
+  if (!state.caseTouched) state.caseOpen = state.idx === 0 || !isNarrow();
+  applyCase();
+
+  // Buchstabenleiste
+  stepTiles($("q-stepbar"), state.schema.keys,
+    state.steps.map(x => x.checked ? !!x.opts[x.sel].correct : null), state.idx);
+
+  // Frage
+  $("q-tile").textContent = st.l;
+  $("q-step-name").textContent = st.name;
+  $("q-step-sub").textContent = st.sub;
+  $("q-text").textContent = st.q;
+
+  // Optionen
+  const box = $("q-options");
+  box.textContent = "";
+  box.classList.toggle("checked", step.checked);
+  step.opts.forEach((opt, i) => {
+    const b = el("button", "opt");
+    b.type = "button";
+    b.setAttribute("role", "radio");
+    b.setAttribute("aria-checked", String(step.sel === i));
+    b.dataset.i = String(i);
+    b.appendChild(el("span", "opt-dot"));
+    const main = el("span", "opt-main");
+    main.appendChild(utterance(opt));
+    if (step.checked) {
+      const status = el("span", "opt-status");
+      if (i === step.sel && opt.correct) { b.classList.add("is-ok"); status.appendChild(icon("check")); status.appendChild(document.createTextNode("Deine Wahl · passt")); }
+      else if (i === step.sel) { b.classList.add("is-bad"); status.appendChild(icon("x")); status.appendChild(document.createTextNode("Deine Wahl · passt hier nicht")); }
+      else if (opt.correct) { b.classList.add("is-best"); status.appendChild(icon("check")); status.appendChild(document.createTextNode("Passt")); }
+      else b.classList.add("is-dim");
+      main.appendChild(status);
+      b.setAttribute("aria-disabled", "true");
+    }
+    b.appendChild(main);
+    b.addEventListener("click", () => selectOption(i));
+    b.addEventListener("keydown", optionKeys);
+    box.appendChild(b);
+  });
+  rovingTabindex();
+
+  // Rückmeldung
+  renderFeedback(step);
+
+  // Knöpfe
+  const back = $("q-back");
+  if (state.idx === 0) setButton(back, "Übersicht", "left");
+  else setButton(back, "Zurück", "left");
+  const primary = $("q-primary");
+  if (!step.checked) {
+    setButton(primary, "Antwort prüfen");
+    primary.disabled = step.sel === null;
+  } else {
+    primary.disabled = false;
+    setButton(primary, state.idx === n - 1 ? "Zur Musterübergabe" : "Weiter", "right", true);
+  }
+}
+
+function applyCase() {
+  $("q-case-text").hidden = !state.caseOpen;
+  $("q-case-toggle").setAttribute("aria-expanded", String(state.caseOpen));
+  $("q-case-toggle-label").textContent = state.caseOpen ? "Fall ausblenden" : "Fall anzeigen";
+}
+$("q-case-toggle").addEventListener("click", () => {
+  state.caseOpen = !state.caseOpen;
+  state.caseTouched = true;
+  applyCase();
+});
+
+function rovingTabindex() {
+  const opts = [...$("q-options").querySelectorAll(".opt")];
+  const step = state.steps[state.idx];
+  const active = step.sel !== null ? step.sel : 0;
+  opts.forEach((b, i) => { b.tabIndex = i === active ? 0 : -1; });
+}
+
+function selectOption(i) {
+  const step = state.steps[state.idx];
+  if (step.checked) return;
+  step.sel = i;
+  $("q-options").querySelectorAll(".opt").forEach((b, k) => b.setAttribute("aria-checked", String(k === i)));
+  rovingTabindex();
+  $("q-primary").disabled = false;
+}
+
+function optionKeys(e) {
+  const opts = [...$("q-options").querySelectorAll(".opt")];
+  const i = opts.indexOf(e.currentTarget);
+  const step = state.steps[state.idx];
+  if (["ArrowDown", "ArrowRight", "ArrowUp", "ArrowLeft"].includes(e.key)) {
+    e.preventDefault();
+    const dir = (e.key === "ArrowDown" || e.key === "ArrowRight") ? 1 : -1;
+    const j = (i + dir + opts.length) % opts.length;
+    if (!step.checked) selectOption(j);
+    opts[j].focus();
+  } else if (e.key === "Enter") {
+    e.preventDefault();
+    if (!step.checked && step.sel === null) selectOption(i);
+    $("q-primary").click();
+  }
+}
+
+function renderFeedback(step) {
+  const fb = $("q-feedback");
+  fb.textContent = "";
+  if (!step.checked) return null;
+  const opt = step.opts[step.sel];
+  const ok = !!opt.correct;
+  const res = el("div", "res " + (ok ? "ok" : "err"));
+  const head = el("div", "res-head");
+  head.appendChild(icon(ok ? "checkCircle" : "xCircle"));
+  head.appendChild(el("span", "res-title", ok ? "Passt" : "Passt hier nicht"));
+  res.appendChild(head);
+  res.appendChild(el("p", "res-body", opt.fb));
+  if (ok && state.schema.id === "iSoBAR" && step.key === "O") {
+    res.appendChild(el("p", "res-hint", HINT_O_ISO));
+  }
+  if (!ok) {
+    const best = step.opts.find(o => o.correct);
+    const better = el("div", "res-better");
+    better.appendChild(el("span", "res-better-label", "Besser so:"));
+    better.appendChild(utterance(best));
+    res.appendChild(better);
+  }
+  fb.appendChild(res);
+  return res;
+}
+
+function scrollIntoViewIfNeeded(node) {
+  const r = node.getBoundingClientRect();
+  const bar = document.querySelector("#view-quiz .actionbar").getBoundingClientRect().height;
+  if (r.top < 0 || r.bottom > window.innerHeight - bar) {
+    node.scrollIntoView({ behavior: reducedMotion() ? "auto" : "smooth", block: "nearest" });
+  }
+}
+
+$("q-primary").addEventListener("click", () => {
+  const step = state.steps[state.idx];
+  if (!step.checked) {
+    if (step.sel === null) return;
+    step.checked = true;
+    renderQuiz();
+    const res = $("q-feedback").firstChild;
+    if (res) scrollIntoViewIfNeeded(res);
+    return;
+  }
+  if (state.idx < state.steps.length - 1) {
+    state.idx++;
+    renderQuiz();
+    window.scrollTo({ top: 0, behavior: "auto" });
+    $("q-text").focus({ preventScroll: true });
+  } else {
+    finishScenario();
+  }
+});
+
+$("q-back").addEventListener("click", () => {
+  if (state.idx === 0) {
+    renderPick();
+    show("pick", "pick-title");
+    return;
+  }
+  state.idx--;
+  renderQuiz();
+  window.scrollTo({ top: 0, behavior: "auto" });
+  $("q-text").focus({ preventScroll: true });
+});
+
+/* ===== 4. Musterübergabe ===== */
+function finishScenario() {
+  const si = state.run[state.pos];
+  state.results[si] = state.steps.map(x => !!x.opts[x.sel].correct);
+  renderSample(si);
+  show("sample", "s-title");
+}
+
+function nextUndone(si) {
+  for (let k = 1; k <= SCENARIOS.length; k++) {
+    const j = (si + k) % SCENARIOS.length;
+    if (!state.results[j]) return j;
+  }
+  return null;
+}
+
+function renderSample(si) {
+  const s = SCENARIOS[si];
+  const sc = state.schema;
+  $("s-kicker").textContent = s.kicker;
+  $("s-lead").textContent = `So klingt die vollständige ${sc.id}-Übergabe.`;
+  const box = $("s-sample");
+  box.textContent = "";
+  sc.keys.forEach(key => {
+    const best = optsFor(s, key).find(o => o.correct);
+    const row = el("div", "sample-line");
+    const t = el("span", "lt", STEPS[key].l);
+    t.setAttribute("aria-hidden", "true");
+    row.appendChild(t);
+    const text = el("div", "sample-text");
+    text.appendChild(el("span", "sample-name", STEPS[key].name));
+    text.appendChild(utterance(best));
+    row.appendChild(text);
+    box.appendChild(row);
+  });
+  const res = state.results[si];
+  $("s-score").textContent = `${res.filter(Boolean).length} von ${res.length} Schritten passend`;
+  stepTiles($("s-stepbar"), sc.keys, res, -1);
+
+  const next = $("s-next");
+  if (state.run.length > 1) {
+    if (state.pos < state.run.length - 1) setButton(next, "Nächstes Szenario", "right", true);
+    else setButton(next, "Zum Ergebnis", "right", true);
+  } else {
+    if (nextUndone(si) !== null) setButton(next, "Nächstes Szenario", "right", true);
+    else setButton(next, "Zum Ergebnis", "right", true);
+  }
+}
+
+$("s-next").addEventListener("click", () => {
+  const si = state.run[state.pos];
+  if (state.run.length > 1) {
+    if (state.pos < state.run.length - 1) { state.pos++; startScenario(); }
+    else { renderResult(state.run); show("result", "r-title"); }
+    return;
+  }
+  const j = nextUndone(si);
+  if (j !== null) startRun([j]);
+  else { renderResult([0, 1, 2]); show("result", "r-title"); }
+});
+$("s-overview").addEventListener("click", () => { renderPick(); show("pick", "pick-title"); });
+
+/* ===== 5. Ergebnis ===== */
+let resultSet = [];
+function renderResult(list) {
+  resultSet = list.filter(i => state.results[i]);
+  const sc = state.schema;
+  let correct = 0, total = 0;
+  resultSet.forEach(i => { correct += state.results[i].filter(Boolean).length; total += state.results[i].length; });
+  const ratio = total ? correct / total * 100 : 0;
+  const rating = RATINGS.find(r => ratio >= r.min);
+  $("r-kicker").textContent = `Auswertung · ${sc.id}`;
+  $("r-score").textContent = "";
+  $("r-score").appendChild(document.createTextNode(String(correct)));
+  $("r-score").appendChild(el("small", null, ` / ${total}`));
+  $("r-score-label").textContent = `Schritte passend (${Math.round(ratio)} %)`;
+  $("r-rating").textContent = rating.text;
+  $("r-tip").textContent = rating.tip;
+
+  const rows = $("r-rows");
+  rows.textContent = "";
+  resultSet.forEach(i => {
+    const res = state.results[i];
+    const row = el("div", "sc-row");
+    const head = el("div", "sc-row-head");
+    head.appendChild(el("span", "sc-row-title", `${i + 1}. ${SCENARIOS[i].topic}`));
+    head.appendChild(el("span", "sc-row-score", `${res.filter(Boolean).length} von ${res.length}`));
+    row.appendChild(head);
+    const tiles = el("ol", "stepbar small");
+    tiles.setAttribute("aria-label", `Szenario ${i + 1}`);
+    stepTiles(tiles, sc.keys, res, -1);
+    row.appendChild(tiles);
+    rows.appendChild(row);
   });
 
-  const merksatzLines = stepKeys.map(key => {
-    const def = STEP_DEFS[key];
-    const explanations = {
-      I: "Wer spricht mit wem, um wen.",
-      S: "Was ist jetzt. Zahlen und Beobachtung.",
-      O: "Konkrete Messwerte und klinische Befunde.",
-      B: "Die Vorgeschichte, die hierher gehört.",
-      A: "Deine ehrliche Einschätzung.",
-      R: "Deine konkrete Bitte oder dein Vorschlag.",
-      RB: "Die Kernpunkte zurückspiegeln, Missverständnisse abfangen."
-    };
-    return `<p style="margin:4px 0; font-size:14px;"><strong>${def.letter}</strong> – ${explanations[key]}</p>`;
-  }).join("");
-
-  resultEl.innerHTML = `
-    <div style="margin-bottom:14px;"><span class="mode-badge">${mode}</span></div>
-    <h2>${headline}</h2>
-    <p><strong>${level}</strong></p>
-    <p>${correct} von ${total} Schritten richtig (${perc}%)</p>
-
-    <div style="background:var(--info-bg); border:1px solid var(--info-border); border-radius:10px; padding:14px; margin:16px 0;">
-      <h3 style="margin:0 0 8px 0; font-size:15px;">Dein Tipp</h3>
-      <p style="margin:0; font-size:14px;">${tipp}</p>
-    </div>
-
-    <div style="background:var(--success-bg); border:1px solid var(--success-border); border-radius:10px; padding:14px; margin:16px 0;">
-      <h3 style="margin:0 0 8px 0; font-size:15px;">Merksatz ${mode}</h3>
-      ${merksatzLines}
-    </div>
-
-    <h3 style="margin:20px 0 10px;">Ergebnis pro Szenario</h3>
-    ${scenarioReviews}
-
-    <div class="controls" style="margin-top:16px;">
-      <button class="secondary" type="button" id="btnNeu">Anderes Schema üben</button>
-    </div>
-  `;
-  resultEl.style.display = "block";
-  trainerApp.style.display = "none";
-  resultEl.scrollIntoView({ behavior: "smooth", block: "start" });
-
-  document.getElementById("btnNeu").addEventListener("click", () => location.reload());
+  $("r-memo-title").textContent = `Merkhilfe ${sc.id}`;
+  const memo = $("r-memo");
+  memo.textContent = "";
+  sc.keys.forEach(key => {
+    const st = STEPS[key];
+    const li = el("li");
+    const t = el("span", "lt", st.l);
+    t.setAttribute("aria-hidden", "true");
+    li.appendChild(t);
+    const txt = el("span");
+    txt.appendChild(el("strong", null, st.name));
+    txt.appendChild(document.createTextNode(": " + st.sub));
+    li.appendChild(txt);
+    memo.appendChild(li);
+  });
+  setButton($("r-again"), "Noch einmal", "redo");
 }
+
+$("r-again").addEventListener("click", () => {
+  const list = resultSet.length ? resultSet.slice() : [0, 1, 2];
+  list.forEach(i => { delete state.results[i]; });
+  startRun(list);
+});
+$("r-other").addEventListener("click", () => {
+  state.schema = null; state.results = {}; state.run = [];
+  show("start", "start-title");
+});
+
+/* ===== Tastatur: Enter löst die primäre Aktion aus ===== */
+const PRIMARY = { pick: "pick-all", quiz: "q-primary", sample: "s-next", result: "r-again" };
+document.addEventListener("keydown", e => {
+  if (e.key !== "Enter" || e.defaultPrevented) return;
+  const t = e.target;
+  if (t.closest && t.closest("button, a, summary, input, textarea, select")) return;
+  const id = PRIMARY[currentView];
+  if (!id) return;
+  const b = $(id);
+  if (b && !b.disabled) { e.preventDefault(); b.click(); }
+});
+
+renderStart();
 </script>
 
 <script>

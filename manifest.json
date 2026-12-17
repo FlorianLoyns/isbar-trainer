@@ -1,7 +1,7 @@
 {
-  "name": "Übergabe-Trainer (SBAR · ISBAR · ISOBAR)",
+  "name": "Übergabe-Trainer (SBAR · ISBAR · iSoBAR)",
   "short_name": "ISBAR",
-  "description": "Strukturierte Patientenübergabe üben — wähle zwischen SBAR, ISBAR und ISOBAR. Lerntool für die Pflegeausbildung.",
+  "description": "Strukturierte Patientenübergabe üben — wähle zwischen SBAR, ISBAR und iSoBAR. Lerntool für die Pflegeausbildung.",
   "start_url": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
