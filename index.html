@@ -403,7 +403,40 @@ html.dark .sb.is-ok .sb-mark, html.dark .sb.is-bad .sb-mark { color: #0a1414; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
-  </style>
+  
+/* ---------- Fallblatt (Aufbau wie im Clinical-Reasoning-Trainer) ---------- */
+.avatar { width: 52px; height: 52px; border-radius: 14px; background: linear-gradient(135deg, var(--teal), var(--teal-dark)); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 18px; flex: none; letter-spacing: -.5px; }
+.avatar.sm { width: 36px; height: 36px; border-radius: 10px; font-size: 13.5px; }
+.patient { display: flex; gap: 12px; align-items: center; margin-bottom: 14px; }
+.p-name { font-weight: 800; font-size: 18px; letter-spacing: -.3px; line-height: 1.15; color: var(--ink); }
+.badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 5px; }
+.badge { font-size: 12px; font-weight: 600; background: var(--bg2); color: var(--body); border-radius: 8px; padding: 3px 8px; }
+.badge.role { background: var(--teal-light); color: var(--teal-ink); }
+.falltext { position: relative; padding-left: 18px; }
+.falltext::before { content: ""; position: absolute; left: 4px; top: 8px; bottom: 8px; width: 2px; background: var(--border); border-radius: 2px; }
+.falltext p { position: relative; margin: 0 0 12px; font-size: 16px; line-height: 1.55; color: var(--body); }
+.falltext p::before { content: ""; position: absolute; left: -18px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 3px var(--card); }
+.falltext p:last-child { margin-bottom: 0; }
+.falltext p.task { color: var(--ink); font-weight: 600; }
+/* Fallzeile über der Frage */
+.casebar { background: var(--card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+.casebar-btn { width: 100%; min-height: 56px; display: flex; align-items: center; gap: 10px; padding: 9px 12px; background: none; border: 0; text-align: left; cursor: pointer; color: inherit; font: inherit; }
+.casebar-btn:active { background: var(--bg2); }
+.casebar-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.casebar-name { font-size: 15px; font-weight: 700; color: var(--ink); line-height: 1.25; }
+.casebar-sum { font-size: 13px; color: var(--muted); line-height: 1.3; overflow-wrap: anywhere; }
+.casebar-label { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 700; color: var(--teal-ink); flex: none; }
+.casebar-label .ic { width: 16px; height: 16px; transition: transform .2s; }
+.casebar-btn[aria-expanded="true"] .casebar-label .ic { transform: rotate(180deg); }
+.casebar .falltext { margin: 2px 14px 14px 16px; }
+.casebar .falltext p { font-size: 15px; }
+.casebar .falltext p::before { box-shadow: 0 0 0 3px var(--card); }
+@media (max-width: 380px) { .casebar-label span { display: none; } }
+/* Nach dem Prüfen: übrige Antworten einklappen */
+.options.checked:not(.show-dim) .opt.is-dim, .options.checked:not(.show-dim) .opt.is-best { display: none; }
+.more-btn { align-self: flex-start; min-height: 44px; padding: 8px 12px; margin-top: -2px; background: none; border: 0; border-radius: 10px; font: inherit; font-size: 14px; font-weight: 700; color: var(--teal-ink); cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.more-btn:active { background: var(--bg2); }
+</style>
 </head>
 <body>
 <div class="app">
@@ -461,6 +494,29 @@ html.dark .sb.is-ok .sb-mark, html.dark .sb.is-bad .sb-mark { color: #0a1414; }
       </div>
     </section>
 
+    <!-- 2b. Fall -->
+    <section class="view" id="view-case" aria-labelledby="c-title" hidden>
+      <div class="view-head">
+        <span class="kicker" id="c-kicker"></span>
+        <h2 class="view-title" id="c-title" tabindex="-1"></h2>
+        <p class="lead">Lies den Fall. Danach baust du die Übergabe Schritt für Schritt auf.</p>
+      </div>
+      <div class="card">
+        <div class="patient">
+          <div class="avatar" id="c-avatar" aria-hidden="true"></div>
+          <div>
+            <div class="p-name" id="c-name"></div>
+            <div class="badges" id="c-badges"></div>
+          </div>
+        </div>
+        <div class="falltext" id="c-text"></div>
+      </div>
+      <div class="actionbar">
+        <button class="btn secondary" type="button" id="c-back"></button>
+        <button class="btn" type="button" id="c-start">Übergabe beginnen</button>
+      </div>
+    </section>
+
     <!-- 3. Frage -->
     <section class="view" id="view-quiz" aria-labelledby="q-text" hidden>
       <div class="progress">
@@ -468,15 +524,13 @@ html.dark .sb.is-ok .sb-mark, html.dark .sb.is-bad .sb-mark { color: #0a1414; }
         <div class="bar" role="progressbar" aria-label="Fortschritt" aria-valuemin="0" aria-valuemax="100" id="q-bar"><div class="bar-fill" id="q-bar-fill"></div></div>
       </div>
 
-      <div class="case" id="q-case">
-        <div class="case-head">
-          <div>
-            <div class="case-kicker" id="q-case-kicker"></div>
-            <h2 class="case-title" id="q-case-title"></h2>
-          </div>
-          <button class="case-toggle" type="button" id="q-case-toggle" aria-expanded="true" aria-controls="q-case-text"><span id="q-case-toggle-label">Fall ausblenden</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-        </div>
-        <p class="case-text" id="q-case-text"></p>
+      <div class="casebar" id="q-case">
+        <button class="casebar-btn" type="button" id="q-case-toggle" aria-expanded="false" aria-controls="q-case-text">
+          <span class="avatar sm" id="q-case-avatar" aria-hidden="true"></span>
+          <span class="casebar-main"><span class="casebar-name" id="q-case-name"></span><span class="casebar-sum" id="q-case-sum"></span></span>
+          <span class="casebar-label"><span id="q-case-toggle-label">Fall anzeigen</span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+        </button>
+        <div class="falltext" id="q-case-text" hidden></div>
       </div>
 
       <ol class="stepbar" id="q-stepbar" aria-label="Schritte"></ol>
@@ -594,6 +648,10 @@ const SCENARIOS = [
     kicker: "Szenario 1 · Verschlechterung nach Operation",
     topic: "Verschlechterung nach Operation",
     title: "Anruf bei der diensthabenden Ärztin",
+    patient: { name: "Herr Müller", ini: "M", badges: ["72 Jahre", "Zimmer 308", "Station 3B · Spätdienst"], role: "Du: Auszubildende im dritten Jahr",
+      sum: "72 Jahre · Blutdruck 95/55, Puls 110",
+      beats: ["Herr Müller hat heute Vormittag eine Hemikolektomie bekommen.", "Seit einer Stunde fällt der Blutdruck, aktuell 95/55 mmHg, Puls 110, Schmerzen 8 von 10. Er ist unruhig und schwitzt."],
+      task: "Du hast mit deiner Praxisanleiterin gesprochen. Sie bleibt beim Patienten, du rufst die Diensthabende an." },
     context: "Spätdienst auf Station 3B. Du bist Auszubildende im dritten Jahr. Herr Müller, 72 Jahre, Zimmer 308, hat heute Vormittag eine Hemikolektomie bekommen. Seit einer Stunde fällt der Blutdruck, aktuell 95/55 mmHg, Puls 110, Schmerzen 8 von 10, er ist unruhig und schwitzt. Du hast mit deiner Praxisanleiterin gesprochen. Sie bleibt beim Patienten, du rufst die Diensthabende an.",
     answers: {
       I: [
@@ -650,6 +708,10 @@ const SCENARIOS = [
     kicker: "Szenario 2 · Schichtwechsel",
     topic: "Schichtwechsel",
     title: "Übergabe an den Spätdienst",
+    patient: { name: "Frau Schmitt", ini: "S", badges: ["79 Jahre", "Zimmer 215", "Unfallchirurgie · Ende Frühdienst"], role: "Du: Pflegefachperson im Frühdienst",
+      sum: "79 Jahre · Tag 2 nach Hüftprothese",
+      beats: ["Frau Schmitt ist zu Hause gestürzt, Schenkelhalsfraktur. Vor zwei Tagen hat sie eine Hüftprothese bekommen.", "Gestern saß sie zum ersten Mal an der Bettkante. Heute Vormittag ist sie mit der Physiotherapie kurz aufgestanden, dabei wurde ihr schwindelig.", "Schmerzen aktuell 3 von 10 unter Metamizol und Oxycodon."],
+      task: "Du übergibst sie an den Spätdienst." },
     context: "Ende des Frühdienstes auf der Unfallchirurgie. Du übergibst Frau Schmitt, 79 Jahre, Zimmer 215. Sie ist zu Hause gestürzt, Schenkelhalsfraktur, vor zwei Tagen hat sie eine Hüftprothese bekommen. Gestern saß sie zum ersten Mal an der Bettkante. Heute Vormittag ist sie mit der Physiotherapie kurz aufgestanden, dabei wurde ihr schwindelig. Schmerzen aktuell 3 von 10 unter Metamizol und Oxycodon.",
     answers: {
       I: [
@@ -713,6 +775,10 @@ const SCENARIOS = [
     kicker: "Szenario 3 · Plötzliche Unruhe in der Nacht",
     topic: "Plötzliche Unruhe in der Nacht",
     title: "Anruf beim diensthabenden Arzt",
+    patient: { name: "Herr Weber", ini: "W", badges: ["84 Jahre", "Zimmer 112", "Geriatrie · Nachtdienst, 2:15 Uhr"], role: "Du: Pflegefachfrau im Nachtdienst",
+      sum: "84 Jahre · seit 30 Minuten unruhig, gestürzt",
+      beats: ["Herr Weber hat eine mittelschwere Demenz und ist seit Montag wegen Flüssigkeitsmangel hier. Am Abend war er ruhig und ansprechbar.", "Seit einer halben Stunde steigt er immer wieder aus dem Bett, wirkt abwesend und reagiert kaum, wenn du ihn ansprichst. Er ist einmal gestürzt, sichtbar verletzt ist er nicht.", "Ruhig ansprechen, Licht anmachen und bei ihm bleiben haben nicht geholfen."],
+      task: "Du rufst den Diensthabenden an." },
     context: "Nachtdienst in der Geriatrie, 2:15 Uhr. Herr Weber, 84 Jahre, Zimmer 112, hat eine mittelschwere Demenz und ist seit Montag wegen Flüssigkeitsmangel hier. Am Abend war er ruhig und ansprechbar. Seit einer halben Stunde steigt er immer wieder aus dem Bett, wirkt abwesend und reagiert kaum, wenn du ihn ansprichst. Er ist einmal gestürzt, sichtbar verletzt ist er nicht. Ruhig ansprechen, Licht anmachen und bei ihm bleiben haben nicht geholfen. Du rufst den Diensthabenden an.",
     answers: {
       I: [
@@ -854,7 +920,7 @@ const state = {
   caseTouched: false
 };
 
-const VIEWS = ["start", "pick", "quiz", "sample", "result"];
+const VIEWS = ["start", "pick", "case", "quiz", "sample", "result"];
 let currentView = "start";
 
 function show(view, focusId) {
@@ -956,10 +1022,34 @@ function startScenario() {
   }));
   state.idx = 0;
   state.caseTouched = false;
-  state.caseOpen = true;
-  renderQuiz();
-  show("quiz", "q-text");
+  state.caseOpen = false;
+  renderCase();
+  show("case", "c-title");
 }
+
+function fillFall(box, p) {
+  box.textContent = "";
+  p.beats.forEach(b => box.appendChild(el("p", null, b)));
+  box.appendChild(el("p", "task", p.task));
+}
+
+function renderCase() {
+  const si = state.run[state.pos];
+  const s = SCENARIOS[si];
+  const p = s.patient;
+  $("c-kicker").textContent = s.kicker;
+  $("c-title").textContent = s.title;
+  $("c-avatar").textContent = p.ini;
+  $("c-name").textContent = p.name;
+  const badges = $("c-badges");
+  badges.textContent = "";
+  p.badges.forEach(b => badges.appendChild(el("span", "badge", b)));
+  badges.appendChild(el("span", "badge role", p.role));
+  fillFall($("c-text"), p);
+  setButton($("c-back"), "Übersicht", "left");
+}
+$("c-start").addEventListener("click", () => { renderQuiz(); show("quiz", "q-text"); });
+$("c-back").addEventListener("click", () => { renderPick(); show("pick", "pick-title"); });
 
 function renderQuiz() {
   const si = state.run[state.pos];
@@ -980,10 +1070,10 @@ function renderQuiz() {
   $("q-bar").setAttribute("aria-valuenow", String(pct));
 
   // Fall
-  $("q-case-kicker").textContent = s.kicker;
-  $("q-case-title").textContent = s.title;
-  $("q-case-text").textContent = s.context;
-  if (!state.caseTouched) state.caseOpen = state.idx === 0 || !isNarrow();
+  $("q-case-avatar").textContent = s.patient.ini;
+  $("q-case-name").textContent = s.patient.name;
+  $("q-case-sum").textContent = s.patient.sum;
+  fillFall($("q-case-text"), s.patient);
   applyCase();
 
   // Buchstabenleiste
@@ -1025,12 +1115,32 @@ function renderQuiz() {
   });
   rovingTabindex();
 
+  // Nach dem Prüfen: übrige Antworten einklappen
+  const oldMore = $("q-more");
+  if (oldMore) oldMore.remove();
+  box.classList.remove("show-dim");
+  const dimCount = box.querySelectorAll(".opt.is-dim, .opt.is-best").length;
+  if (step.checked && dimCount) {
+    const more = el("button", "more-btn");
+    more.type = "button";
+    more.id = "q-more";
+    more.setAttribute("aria-expanded", "false");
+    const moreText = n2 => n2 === 1 ? "1 weitere Antwort" : n2 + " weitere Antworten";
+    more.textContent = moreText(dimCount) + " anzeigen";
+    more.addEventListener("click", () => {
+      const open = box.classList.toggle("show-dim");
+      more.setAttribute("aria-expanded", String(open));
+      more.textContent = moreText(dimCount) + (open ? " ausblenden" : " anzeigen");
+    });
+    box.after(more);
+  }
+
   // Rückmeldung
   renderFeedback(step);
 
   // Knöpfe
   const back = $("q-back");
-  if (state.idx === 0) setButton(back, "Übersicht", "left");
+  if (state.idx === 0) setButton(back, "Zum Fall", "left");
   else setButton(back, "Zurück", "left");
   const primary = $("q-primary");
   if (!step.checked) {
@@ -1142,8 +1252,8 @@ $("q-primary").addEventListener("click", () => {
 
 $("q-back").addEventListener("click", () => {
   if (state.idx === 0) {
-    renderPick();
-    show("pick", "pick-title");
+    renderCase();
+    show("case", "c-title");
     return;
   }
   state.idx--;
@@ -1276,7 +1386,7 @@ $("r-other").addEventListener("click", () => {
 });
 
 /* ===== Tastatur: Enter löst die primäre Aktion aus ===== */
-const PRIMARY = { pick: "pick-all", quiz: "q-primary", sample: "s-next", result: "r-again" };
+const PRIMARY = { pick: "pick-all", case: "c-start", quiz: "q-primary", sample: "s-next", result: "r-again" };
 document.addEventListener("keydown", e => {
   if (e.key !== "Enter" || e.defaultPrevented) return;
   const t = e.target;
