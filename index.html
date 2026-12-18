@@ -436,6 +436,7 @@ html.dark .sb.is-ok .sb-mark, html.dark .sb.is-bad .sb-mark { color: #0a1414; }
 .options.checked:not(.show-dim) .opt.is-dim, .options.checked:not(.show-dim) .opt.is-best { display: none; }
 .more-btn { align-self: flex-start; min-height: 44px; padding: 8px 12px; margin-top: -2px; background: none; border: 0; border-radius: 10px; font: inherit; font-size: 14px; font-weight: 700; color: var(--teal-ink); cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
 .more-btn:active { background: var(--bg2); }
+.more-body > p:first-child { margin: 0 0 10px; }
 </style>
 <script type="application/ld+json">
 {
@@ -510,6 +511,31 @@ html.dark .sb.is-ok .sb-mark, html.dark .sb.is-bad .sb-mark { color: #0a1414; }
         <p class="lead">Wähle ein Schema und übe in drei Fällen, wie eine klare Übergabe klingt.</p>
       </div>
       <div class="pick-list" id="schema-list"></div>
+      <details class="more">
+        <summary>Was ist das ISBAR-Schema?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="more-body">
+          <p>ISBAR ist eine feste Reihenfolge für Übergaben und für Anrufe beim ärztlichen Dienst. Jeder Buchstabe steht für einen Schritt:</p>
+          <ul class="src-list">
+            <li><strong>I – Identification:</strong> Wer spricht, und über wen?</li>
+            <li><strong>S – Situation:</strong> Was ist jetzt los?</li>
+            <li><strong>B – Background:</strong> Was muss man zur Vorgeschichte wissen?</li>
+            <li><strong>A – Assessment:</strong> Wie schätze ich die Lage ein?</li>
+            <li><strong>R – Recommendation:</strong> Was brauche ich, was schlage ich vor?</li>
+          </ul>
+          <p class="note">Das SBAR-Schema hat dieselben Schritte ohne das I. Die Vorstellung gehört dort mit in die Situation.</p>
+        </div>
+      </details>
+      <details class="more">
+        <summary>ISBAR oder iSoBAR: Was ist der Unterschied?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="more-body">
+          <p>iSoBAR hat sechs Schritte statt fünf: Identify, Situation, Observations, Background, Agreed plan, Read back. Drei Dinge sind anders als bei ISBAR:</p>
+          <ul class="src-list">
+            <li><strong>Observations:</strong> Messwerte und Beobachtungen haben einen eigenen Schritt.</li>
+            <li><strong>Agreed plan:</strong> Statt Einschätzung und Empfehlung wird festgehalten, was beide Seiten vereinbaren.</li>
+            <li><strong>Read back:</strong> Am Ende wiederholt die Person, die übernimmt, das Wichtigste, und die andere bestätigt es.</li>
+          </ul>
+        </div>
+      </details>
       <details class="more">
         <summary>Woher kommen die Schemata?<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
         <div class="more-body">
