@@ -3,7 +3,7 @@
 **Strukturierte Patientenübergabe üben — wähle zwischen SBAR, ISBAR und iSoBAR**
 
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-green.svg)](LICENSE) [![Inhalte: CC BY-SA 4.0](https://img.shields.io/badge/Inhalte-CC%20BY--SA%204.0-blue.svg)](LICENSE-CONTENT.md)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-blue)](https://florianloyns.github.io/isbar-trainer/index.html)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-blue)](https://florianloyns.com/isbar-trainer/index.html)
 ![Keine Abhängigkeiten](https://img.shields.io/badge/Abh%C3%A4ngigkeiten-keine-brightgreen)
 ![Schema](https://img.shields.io/badge/Schema-SBAR%20%C2%B7%20ISBAR%20%C2%B7%20iSoBAR-teal)
 
@@ -15,7 +15,7 @@ Dieses Repository enthält einen interaktiven Trainer für die strukturierte Pat
 
 Der Trainer richtet sich an Auszubildende in der generalistischen Pflegeausbildung, die typische Übergabesituationen üben möchten: Anruf bei der diensthabenden Ärztin, Schichtwechsel und plötzliche Unruhe in der Nacht.
 
-**[Hier klicken, um den Übergabe-Trainer direkt online auszuprobieren!](https://FlorianLoyns.github.io/isbar-trainer/)**
+**[Hier klicken, um den Übergabe-Trainer direkt online auszuprobieren!](https://florianloyns.com/isbar-trainer/)**
 
 ## Beschreibung
 
@@ -44,7 +44,7 @@ Der Trainer ist als **Übungsimpuls** gedacht, nicht als Prüfungsinstrument. Di
 
 ## Verwendung
 
-1. Öffne die Webseite über den [Link oben](https://FlorianLoyns.github.io/isbar-trainer/).
+1. Öffne die Webseite über den [Link oben](https://florianloyns.com/isbar-trainer/).
 2. Wähle dein Schema (SBAR, ISBAR oder iSoBAR).
 3. Wähle ein Szenario oder „Alle drei nacheinander“.
 4. Beantworte Schritt für Schritt, was du sagen würdest. Mit „Zurück“ kannst du frühere Schritte noch einmal ansehen.
